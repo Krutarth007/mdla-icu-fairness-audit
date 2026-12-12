@@ -1,6 +1,5 @@
 # MDLA: a pre-deployment audit of missingness-encoded demographic information in ICU mortality prediction
 
-[![tests](https://github.com/Krutarth007/mdla-icu-fairness-audit/actions/workflows/tests.yml/badge.svg)](https://github.com/Krutarth007/mdla-icu-fairness-audit/actions/workflows/tests.yml)
 [![Open the quick start in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Krutarth007/mdla-icu-fairness-audit/blob/main/notebooks/00_quickstart_synthetic_demo.ipynb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)](mdla_audit_pkg/pyproject.toml)
