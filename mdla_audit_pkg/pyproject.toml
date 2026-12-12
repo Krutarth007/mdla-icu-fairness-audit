@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mdla-audit"
+version = "1.0.0"
+description = "Missingness Demographic Leakage Audit for clinical prediction models"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24", "pandas>=1.5", "scipy>=1.9", "scikit-learn>=1.2", "statsmodels>=0.13"]
+
+[tool.setuptools]
+packages = ["mdla_audit"]
