@@ -1,0 +1,93 @@
+cff-version: 1.2.0
+message: >-
+  If you use MDLA, the mdla_audit library, the results or the figure code, please cite the paper
+  (preferred citation below) and this software.
+type: software
+title: "MDLA: Missingness Demographic Leakage Audit for ICU mortality prediction (mdla-icu-fairness-audit)"
+abstract: >-
+  The Missingness Demographic Leakage Audit (MDLA) is a four-step pre-deployment audit that tests whether the
+  pattern of absent measurements encodes demographic information and whether that information changes a clinical
+  prediction model's behavior for any group, with practical margins and a RED / AMBER / GREEN decision rule. This
+  repository contains the mdla_audit Python library, the full analysis on MIMIC-IV v2.2 (50,827 ICU stays) and
+  eICU-CRD v2.0 (135,788 stays in 207 hospitals) with all outputs, the code that draws every figure, a SHA-256 run
+  manifest, and a quick start on simulated data.
+authors:
+  - family-names: Patel
+    given-names: Krutarth
+    orcid: "https://orcid.org/0009-0002-8748-8098"
+    email: krutarthpatel1997@gmail.com
+  - family-names: Beedala
+    given-names: Phanindra
+    orcid: "https://orcid.org/0009-0005-3396-3422"
+version: 2.0.0
+date-released: "2026-12-12"
+license: MIT
+repository-code: "https://github.com/Krutarth007/mdla-icu-fairness-audit"
+url: "https://github.com/Krutarth007/mdla-icu-fairness-audit"
+keywords:
+  - missing data
+  - informative missingness
+  - algorithmic fairness
+  - health equity
+  - clinical decision support
+  - ICU mortality prediction
+  - pre-deployment audit
+  - AI governance
+  - model calibration
+  - MIMIC-IV
+  - eICU-CRD
+preferred-citation:
+  type: article
+  title: >-
+    Unmeasured but Not Unbiased: The Missingness Demographic Leakage Audit (MDLA) for Calibration-Aware Fairness
+    Evaluation in Critical Care Mortality Prediction
+  authors:
+    - family-names: Patel
+      given-names: Krutarth
+      orcid: "https://orcid.org/0009-0002-8748-8098"
+    - family-names: Beedala
+      given-names: Phanindra
+      orcid: "https://orcid.org/0009-0005-3396-3422"
+  journal: medRxiv
+  year: 2026
+  doi: 10.64898/2026.05.01.26352193
+  notes: Preprint
+references:
+  - type: data
+    title: MIMIC-IV (version 2.2)
+    authors:
+      - family-names: Johnson
+        given-names: Alistair
+      - family-names: Bulgarelli
+        given-names: Lucas
+      - family-names: Pollard
+        given-names: Tom
+      - family-names: Horng
+        given-names: Steven
+      - family-names: Celi
+        given-names: Leo Anthony
+      - family-names: Mark
+        given-names: Roger
+    publisher:
+      name: PhysioNet
+    year: 2023
+    doi: 10.13026/6mm1-ek67
+  - type: data
+    title: eICU Collaborative Research Database (version 2.0)
+    authors:
+      - family-names: Pollard
+        given-names: Tom
+      - family-names: Johnson
+        given-names: Alistair
+      - family-names: Raffa
+        given-names: Jesse
+      - family-names: Celi
+        given-names: Leo Anthony
+      - family-names: Badawi
+        given-names: Omar
+      - family-names: Mark
+        given-names: Roger
+    publisher:
+      name: PhysioNet
+    year: 2019
+    doi: 10.13026/C2WM1R
