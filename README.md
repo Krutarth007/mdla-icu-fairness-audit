@@ -3,10 +3,8 @@
 [![Open the quick start in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Krutarth007/mdla-icu-fairness-audit/blob/main/notebooks/00_quickstart_synthetic_demo.ipynb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)](mdla_audit_pkg/pyproject.toml)
-[![Preprint](https://img.shields.io/badge/preprint-medRxiv-b31b1b)](https://doi.org/10.64898/2026.05.01.26352193)
 [![Data](https://img.shields.io/badge/data-MIMIC--IV%20v2.2%20%7C%20eICU--CRD%20v2.0-2a6f97)](#data-access-and-privacy)
-<!-- After the first Zenodo release, add the DOI badge here, for example:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25137756.svg)](https://doi.org/10.5281/zenodo.25137756)
 
 **Does the pattern of which tests were *not* done tell a model who the patient is?** In intensive care, whether a
 lactate, blood gas or troponin was measured depends on illness severity, on the hospital, and sometimes on the patient's
@@ -229,19 +227,19 @@ If you use MDLA, the `mdla_audit` library, the results or the figure code, pleas
 GitHub's **Cite this repository** button (top right) gives both, from [`CITATION.cff`](CITATION.cff).
 
 ```bibtex
-@article{patel2026mdla,
+@article{XXX,
   title   = {Unmeasured but Not Unbiased: The Missingness Demographic Leakage Audit (MDLA) for
              Calibration-Aware Fairness Evaluation in Critical Care Mortality Prediction},
-  author  = {Patel, Krutarth and Beedala, Phanindra},
-  journal = {medRxiv},
+  author  = {},
+  journal = {},
   year    = {2026},
-  doi     = {10.64898/2026.05.01.26352193},
-  note    = {Preprint}
+  doi     = {},
+  note    = {}
 }
 
-@software{patel2026mdla_software,
+@software{XXX,
   title   = {{MDLA}: Missingness Demographic Leakage Audit for ICU mortality prediction (mdla-icu-fairness-audit)},
-  author  = {Patel, Krutarth and Beedala, Phanindra},
+  author  = {},
   year    = {2026},
   version = {2.0.0},
   license = {MIT},
@@ -270,5 +268,4 @@ predictions. **v1** (the preprint) is preserved in [`archive/v1/`](archive/v1). 
 
 Code is released under the [MIT License](LICENSE). Questions, bug reports and ideas are welcome as
 [GitHub issues](https://github.com/Krutarth007/mdla-icu-fairness-audit/issues); see [`CONTRIBUTING.md`](CONTRIBUTING.md).
-Corresponding author: Krutarth Patel ([ORCID 0009-0002-8748-8098](https://orcid.org/0009-0002-8748-8098)),
-krutarthpatel1997@gmail.com.
+Corresponding author: {}
