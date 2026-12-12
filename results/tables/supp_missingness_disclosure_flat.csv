@@ -1,0 +1,121 @@
+algo,access,concept,missing_pct_training,missing_pct_White,missing_pct_Black,missing_pct_Hispanic,missing_pct_Asian,missing_pct_Other,missing_pct_Unknown,handling
+XGB,impute,Heart rate,0.13,0.15,0.09,0.32,0.0,0.0,0.06,training-median imputation; absence not visible to the model
+XGB,impute,Systolic BP,0.39,0.38,0.4,0.72,0.1,0.29,0.45,training-median imputation; absence not visible to the model
+XGB,impute,Mean arterial pressure,0.17,0.2,0.09,0.4,0.1,0.0,0.09,training-median imputation; absence not visible to the model
+XGB,impute,Respiratory rate,0.25,0.29,0.22,0.4,0.0,0.15,0.13,training-median imputation; absence not visible to the model
+XGB,impute,SpO2,0.19,0.19,0.22,0.4,0.0,0.0,0.21,training-median imputation; absence not visible to the model
+XGB,impute,Temperature,3.27,3.29,1.73,2.81,2.78,3.13,4.5,training-median imputation; absence not visible to the model
+XGB,impute,GCS,0.46,0.44,0.4,0.8,0.67,0.29,0.54,training-median imputation; absence not visible to the model
+XGB,impute,Creatinine,0.82,0.83,0.89,1.2,1.05,0.66,0.6,training-median imputation; absence not visible to the model
+XGB,impute,Urea nitrogen,0.83,0.84,0.86,1.2,1.05,0.66,0.62,training-median imputation; absence not visible to the model
+XGB,impute,Lactate,30.93,32.17,32.66,31.65,31.03,28.43,23.89,training-median imputation; absence not visible to the model
+XGB,impute,Haemoglobin,0.94,0.94,1.17,1.2,1.92,0.87,0.56,training-median imputation; absence not visible to the model
+XGB,impute,Haematocrit,0.87,0.87,1.08,1.12,1.63,0.87,0.47,training-median imputation; absence not visible to the model
+XGB,impute,Platelets,0.93,0.92,1.17,1.2,1.63,0.87,0.58,training-median imputation; absence not visible to the model
+XGB,impute,White cell count,0.95,0.95,1.23,1.2,1.72,0.8,0.56,training-median imputation; absence not visible to the model
+XGB,impute,Sodium,1.18,1.12,1.11,1.37,1.34,1.46,1.39,training-median imputation; absence not visible to the model
+XGB,impute,Potassium,1.25,1.19,1.11,1.45,1.34,1.46,1.48,training-median imputation; absence not visible to the model
+XGB,impute,Bicarbonate,1.19,1.1,1.17,1.37,1.44,1.53,1.5,training-median imputation; absence not visible to the model
+XGB,impute,Chloride,1.17,1.1,1.14,1.37,1.44,1.46,1.39,training-median imputation; absence not visible to the model
+XGB,impute,Glucose,1.54,1.5,1.29,1.69,1.44,1.46,1.95,training-median imputation; absence not visible to the model
+XGB,impute,PaO2,50.03,51.23,58.72,52.45,53.74,48.76,36.7,training-median imputation; absence not visible to the model
+XGB,impute,PaCO2,50.03,51.23,58.78,52.53,53.74,48.76,36.7,training-median imputation; absence not visible to the model
+XGB,impute,pH (arterial),48.96,50.24,57.52,51.0,52.78,47.01,35.6,training-median imputation; absence not visible to the model
+XGB,impute,ALT,50.58,53.26,43.96,48.19,47.8,49.34,43.08,training-median imputation; absence not visible to the model
+XGB,impute,AST,50.44,53.09,43.78,47.95,47.61,49.2,43.06,training-median imputation; absence not visible to the model
+XGB,impute,Bilirubin,50.99,53.66,44.09,48.92,47.61,50.0,43.68,training-median imputation; absence not visible to the model
+XGB,impute,Albumin,62.28,64.47,57.98,58.63,60.44,62.97,55.18,training-median imputation; absence not visible to the model
+XGB,impute,INR,9.91,10.07,15.06,12.05,9.96,8.75,5.29,training-median imputation; absence not visible to the model
+XGB,impute,PTT,10.45,10.57,16.05,12.37,10.63,9.04,5.81,training-median imputation; absence not visible to the model
+XGB,impute,Urine output,2.71,2.47,5.3,3.37,2.87,2.55,1.95,training-median imputation; absence not visible to the model
+XGB,impute,Troponin,77.99,78.84,74.71,84.26,81.03,79.52,73.07,not a model input (audited only)
+XGB,indicators,Heart rate,0.13,0.15,0.09,0.32,0.0,0.0,0.06,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,Systolic BP,0.39,0.38,0.4,0.72,0.1,0.29,0.45,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,Mean arterial pressure,0.17,0.2,0.09,0.4,0.1,0.0,0.09,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,Respiratory rate,0.25,0.29,0.22,0.4,0.0,0.15,0.13,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,SpO2,0.19,0.19,0.22,0.4,0.0,0.0,0.21,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,Temperature,3.27,3.29,1.73,2.81,2.78,3.13,4.5,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,GCS,0.46,0.44,0.4,0.8,0.67,0.29,0.54,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,Creatinine,0.82,0.83,0.89,1.2,1.05,0.66,0.6,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,Urea nitrogen,0.83,0.84,0.86,1.2,1.05,0.66,0.62,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,Lactate,30.93,32.17,32.66,31.65,31.03,28.43,23.89,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,Haemoglobin,0.94,0.94,1.17,1.2,1.92,0.87,0.56,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,Haematocrit,0.87,0.87,1.08,1.12,1.63,0.87,0.47,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,Platelets,0.93,0.92,1.17,1.2,1.63,0.87,0.58,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,White cell count,0.95,0.95,1.23,1.2,1.72,0.8,0.56,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,Sodium,1.18,1.12,1.11,1.37,1.34,1.46,1.39,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,Potassium,1.25,1.19,1.11,1.45,1.34,1.46,1.48,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,Bicarbonate,1.19,1.1,1.17,1.37,1.44,1.53,1.5,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,Chloride,1.17,1.1,1.14,1.37,1.44,1.46,1.39,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,Glucose,1.54,1.5,1.29,1.69,1.44,1.46,1.95,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,PaO2,50.03,51.23,58.72,52.45,53.74,48.76,36.7,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,PaCO2,50.03,51.23,58.78,52.53,53.74,48.76,36.7,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,pH (arterial),48.96,50.24,57.52,51.0,52.78,47.01,35.6,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,ALT,50.58,53.26,43.96,48.19,47.8,49.34,43.08,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,AST,50.44,53.09,43.78,47.95,47.61,49.2,43.06,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,Bilirubin,50.99,53.66,44.09,48.92,47.61,50.0,43.68,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,Albumin,62.28,64.47,57.98,58.63,60.44,62.97,55.18,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,INR,9.91,10.07,15.06,12.05,9.96,8.75,5.29,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,PTT,10.45,10.57,16.05,12.37,10.63,9.04,5.81,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,Urine output,2.71,2.47,5.3,3.37,2.87,2.55,1.95,training-median imputation plus one absence indicator per measurement concept
+XGB,indicators,Troponin,77.99,78.84,74.71,84.26,81.03,79.52,73.07,not a model input (audited only)
+XGB,native,Heart rate,0.13,0.15,0.09,0.32,0.0,0.0,0.06,"missing values passed to the learner, which routes them at each split"
+XGB,native,Systolic BP,0.39,0.38,0.4,0.72,0.1,0.29,0.45,"missing values passed to the learner, which routes them at each split"
+XGB,native,Mean arterial pressure,0.17,0.2,0.09,0.4,0.1,0.0,0.09,"missing values passed to the learner, which routes them at each split"
+XGB,native,Respiratory rate,0.25,0.29,0.22,0.4,0.0,0.15,0.13,"missing values passed to the learner, which routes them at each split"
+XGB,native,SpO2,0.19,0.19,0.22,0.4,0.0,0.0,0.21,"missing values passed to the learner, which routes them at each split"
+XGB,native,Temperature,3.27,3.29,1.73,2.81,2.78,3.13,4.5,"missing values passed to the learner, which routes them at each split"
+XGB,native,GCS,0.46,0.44,0.4,0.8,0.67,0.29,0.54,"missing values passed to the learner, which routes them at each split"
+XGB,native,Creatinine,0.82,0.83,0.89,1.2,1.05,0.66,0.6,"missing values passed to the learner, which routes them at each split"
+XGB,native,Urea nitrogen,0.83,0.84,0.86,1.2,1.05,0.66,0.62,"missing values passed to the learner, which routes them at each split"
+XGB,native,Lactate,30.93,32.17,32.66,31.65,31.03,28.43,23.89,"missing values passed to the learner, which routes them at each split"
+XGB,native,Haemoglobin,0.94,0.94,1.17,1.2,1.92,0.87,0.56,"missing values passed to the learner, which routes them at each split"
+XGB,native,Haematocrit,0.87,0.87,1.08,1.12,1.63,0.87,0.47,"missing values passed to the learner, which routes them at each split"
+XGB,native,Platelets,0.93,0.92,1.17,1.2,1.63,0.87,0.58,"missing values passed to the learner, which routes them at each split"
+XGB,native,White cell count,0.95,0.95,1.23,1.2,1.72,0.8,0.56,"missing values passed to the learner, which routes them at each split"
+XGB,native,Sodium,1.18,1.12,1.11,1.37,1.34,1.46,1.39,"missing values passed to the learner, which routes them at each split"
+XGB,native,Potassium,1.25,1.19,1.11,1.45,1.34,1.46,1.48,"missing values passed to the learner, which routes them at each split"
+XGB,native,Bicarbonate,1.19,1.1,1.17,1.37,1.44,1.53,1.5,"missing values passed to the learner, which routes them at each split"
+XGB,native,Chloride,1.17,1.1,1.14,1.37,1.44,1.46,1.39,"missing values passed to the learner, which routes them at each split"
+XGB,native,Glucose,1.54,1.5,1.29,1.69,1.44,1.46,1.95,"missing values passed to the learner, which routes them at each split"
+XGB,native,PaO2,50.03,51.23,58.72,52.45,53.74,48.76,36.7,"missing values passed to the learner, which routes them at each split"
+XGB,native,PaCO2,50.03,51.23,58.78,52.53,53.74,48.76,36.7,"missing values passed to the learner, which routes them at each split"
+XGB,native,pH (arterial),48.96,50.24,57.52,51.0,52.78,47.01,35.6,"missing values passed to the learner, which routes them at each split"
+XGB,native,ALT,50.58,53.26,43.96,48.19,47.8,49.34,43.08,"missing values passed to the learner, which routes them at each split"
+XGB,native,AST,50.44,53.09,43.78,47.95,47.61,49.2,43.06,"missing values passed to the learner, which routes them at each split"
+XGB,native,Bilirubin,50.99,53.66,44.09,48.92,47.61,50.0,43.68,"missing values passed to the learner, which routes them at each split"
+XGB,native,Albumin,62.28,64.47,57.98,58.63,60.44,62.97,55.18,"missing values passed to the learner, which routes them at each split"
+XGB,native,INR,9.91,10.07,15.06,12.05,9.96,8.75,5.29,"missing values passed to the learner, which routes them at each split"
+XGB,native,PTT,10.45,10.57,16.05,12.37,10.63,9.04,5.81,"missing values passed to the learner, which routes them at each split"
+XGB,native,Urine output,2.71,2.47,5.3,3.37,2.87,2.55,1.95,"missing values passed to the learner, which routes them at each split"
+XGB,native,Troponin,77.99,78.84,74.71,84.26,81.03,79.52,73.07,not a model input (audited only)
+LR,indicators,Heart rate,0.13,0.15,0.09,0.32,0.0,0.0,0.06,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,Systolic BP,0.39,0.38,0.4,0.72,0.1,0.29,0.45,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,Mean arterial pressure,0.17,0.2,0.09,0.4,0.1,0.0,0.09,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,Respiratory rate,0.25,0.29,0.22,0.4,0.0,0.15,0.13,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,SpO2,0.19,0.19,0.22,0.4,0.0,0.0,0.21,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,Temperature,3.27,3.29,1.73,2.81,2.78,3.13,4.5,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,GCS,0.46,0.44,0.4,0.8,0.67,0.29,0.54,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,Creatinine,0.82,0.83,0.89,1.2,1.05,0.66,0.6,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,Urea nitrogen,0.83,0.84,0.86,1.2,1.05,0.66,0.62,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,Lactate,30.93,32.17,32.66,31.65,31.03,28.43,23.89,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,Haemoglobin,0.94,0.94,1.17,1.2,1.92,0.87,0.56,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,Haematocrit,0.87,0.87,1.08,1.12,1.63,0.87,0.47,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,Platelets,0.93,0.92,1.17,1.2,1.63,0.87,0.58,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,White cell count,0.95,0.95,1.23,1.2,1.72,0.8,0.56,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,Sodium,1.18,1.12,1.11,1.37,1.34,1.46,1.39,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,Potassium,1.25,1.19,1.11,1.45,1.34,1.46,1.48,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,Bicarbonate,1.19,1.1,1.17,1.37,1.44,1.53,1.5,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,Chloride,1.17,1.1,1.14,1.37,1.44,1.46,1.39,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,Glucose,1.54,1.5,1.29,1.69,1.44,1.46,1.95,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,PaO2,50.03,51.23,58.72,52.45,53.74,48.76,36.7,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,PaCO2,50.03,51.23,58.78,52.53,53.74,48.76,36.7,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,pH (arterial),48.96,50.24,57.52,51.0,52.78,47.01,35.6,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,ALT,50.58,53.26,43.96,48.19,47.8,49.34,43.08,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,AST,50.44,53.09,43.78,47.95,47.61,49.2,43.06,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,Bilirubin,50.99,53.66,44.09,48.92,47.61,50.0,43.68,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,Albumin,62.28,64.47,57.98,58.63,60.44,62.97,55.18,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,INR,9.91,10.07,15.06,12.05,9.96,8.75,5.29,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,PTT,10.45,10.57,16.05,12.37,10.63,9.04,5.81,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,Urine output,2.71,2.47,5.3,3.37,2.87,2.55,1.95,training-median imputation plus one absence indicator per measurement concept
+LR,indicators,Troponin,77.99,78.84,74.71,84.26,81.03,79.52,73.07,not a model input (audited only)

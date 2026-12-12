@@ -1,0 +1,30 @@
+concept,harmonised_%missing,naive_%missing,MIMIC-IV_%missing
+Heart rate,0.3,1.9,0.1
+Systolic BP,0.3,75.7,0.4
+Mean arterial pressure,0.5,75.5,0.2
+Respiratory rate,0.7,8.9,0.3
+SpO2,0.6,2.8,0.2
+Temperature,3.7,90.5,3.3
+GCS,26.5,30.1,0.5
+Creatinine,5.8,11.6,0.8
+Urea nitrogen,6.1,12.0,0.8
+Lactate,67.3,75.6,31.0
+Haemoglobin,6.8,14.1,0.9
+Haematocrit,6.2,13.6,0.8
+Platelets,8.3,16.1,0.9
+White cell count,7.1,15.1,0.9
+Sodium,5.8,11.6,1.1
+Potassium,5.6,11.1,1.2
+Bicarbonate,11.3,17.0,1.2
+Chloride,6.4,12.3,1.1
+Glucose,6.3,12.3,1.5
+PaO2,59.7,68.2,50.0
+PaCO2,60.0,68.5,50.0
+pH (arterial),60.4,68.8,48.9
+ALT,43.6,60.3,50.7
+AST,43.0,59.8,50.5
+Bilirubin,45.0,60.9,51.1
+Albumin,41.2,57.1,62.4
+INR,47.2,65.5,9.9
+PTT,60.9,76.0,10.4
+Urine output,24.6,100.0,2.8

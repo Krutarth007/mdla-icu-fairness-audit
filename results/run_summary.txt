@@ -1,0 +1,9 @@
+Development cohort: 50,827 ICU stays; eICU-CRD: 135,788 stays in 207 hospitals.
+Step 1: 4 concepts with a detectable adjusted Black-White testing difference; 0 beyond the 5 pp margin.
+Step 2: race from absence, macro AUROC 0.555 (95% CI 0.547 to 0.560); permutation null 95th centile 0.506; beyond clinical context +0.0000 (95% CI -0.0009 to 0.0016).
+Step 3: 16/30 concepts associated with race at 5% FDR; largest Cramer's V 0.060.
+Step 4D (XGBoost, matched alert budget): change in race AUROC gap with indicators -0.0012 (95% CI -0.0092 to 0.0080); with native handling 0.0003 (95% CI -0.0126 to 0.0115).
+Deployed model (APACHE IVa): O:E Black 0.709 (95% CI 0.651 to 0.760), White 0.800 (95% CI 0.761 to 0.841).
+S5 (simulated, random mechanism): observed Black-White leakage 0.586; mean Step 4D harm first beyond the margin at leakage nan (indicators) and nan (native); whole interval beyond the margin at nan and nan (nan = not reached).
+Decisions at default margins: XGB_impute AMBER; XGB_indicators AMBER; XGB_native AMBER; LR_indicators AMBER
+Sensitivity, margin-based screen: XGB_impute AMBER; XGB_indicators AMBER; XGB_native AMBER; LR_indicators AMBER

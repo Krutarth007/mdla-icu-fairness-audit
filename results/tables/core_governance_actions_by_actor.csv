@@ -1,0 +1,33 @@
+actor,when,action,algo,access,decision
+Model developer or vendor,Before release,"Publish Steps 1-3 by subgroup (missingness rates, adjusted differences, leakage AUROC with interval) in the model documentation.",XGB,impute,AMBER
+Deploying institution,Before go-live,"Re-run Steps 1-3 on local data; they need only the model input table, demographics and case-mix fields.",XGB,impute,AMBER
+Clinical ordering leads,Before go-live,"Review ordering pathways for the tests with the largest adjusted differences (for example blood gases, coagulation, liver panel) with the clinicians who order them.",XGB,impute,AMBER
+Governance committee,Decision,Deploy only with monitoring of subgroup sensitivity and alert rates; set a re-audit date (for example 3 months).,XGB,impute,AMBER
+Model developer or vendor,Before release,"Report Step 4D (paired retraining) with repeated-split intervals; if not possible, support the deployer's Step 4L probe.",XGB,impute,AMBER
+Deploying institution,Before go-live,Recalibrate globally on local data (Section S4 gives the sample size needed); use group-specific calibration only where groups have enough events.,XGB,impute,AMBER
+Interface and informatics team,First,Verify every input against its local source system (missingness and distribution per input versus the developer's) before any performance review.,XGB,impute,AMBER
+Deploying institution,After go-live,"Repeat Steps 1-3, the subgroup audit and calibration after changes in source systems, ordering practice or case mix.",XGB,impute,AMBER
+Model developer or vendor,Before release,"Publish Steps 1-3 by subgroup (missingness rates, adjusted differences, leakage AUROC with interval) in the model documentation.",XGB,indicators,AMBER
+Deploying institution,Before go-live,"Re-run Steps 1-3 on local data; they need only the model input table, demographics and case-mix fields.",XGB,indicators,AMBER
+Clinical ordering leads,Before go-live,"Review ordering pathways for the tests with the largest adjusted differences (for example blood gases, coagulation, liver panel) with the clinicians who order them.",XGB,indicators,AMBER
+Governance committee,Decision,Deploy only with monitoring of subgroup sensitivity and alert rates; set a re-audit date (for example 3 months).,XGB,indicators,AMBER
+Model developer or vendor,Before release,"Report Step 4D (paired retraining) with repeated-split intervals; if not possible, support the deployer's Step 4L probe.",XGB,indicators,AMBER
+Deploying institution,Before go-live,Recalibrate globally on local data (Section S4 gives the sample size needed); use group-specific calibration only where groups have enough events.,XGB,indicators,AMBER
+Interface and informatics team,First,Verify every input against its local source system (missingness and distribution per input versus the developer's) before any performance review.,XGB,indicators,AMBER
+Deploying institution,After go-live,"Repeat Steps 1-3, the subgroup audit and calibration after changes in source systems, ordering practice or case mix.",XGB,indicators,AMBER
+Model developer or vendor,Before release,"Publish Steps 1-3 by subgroup (missingness rates, adjusted differences, leakage AUROC with interval) in the model documentation.",XGB,native,AMBER
+Deploying institution,Before go-live,"Re-run Steps 1-3 on local data; they need only the model input table, demographics and case-mix fields.",XGB,native,AMBER
+Clinical ordering leads,Before go-live,"Review ordering pathways for the tests with the largest adjusted differences (for example blood gases, coagulation, liver panel) with the clinicians who order them.",XGB,native,AMBER
+Governance committee,Decision,Deploy only with monitoring of subgroup sensitivity and alert rates; set a re-audit date (for example 3 months).,XGB,native,AMBER
+Model developer or vendor,Before release,"Report Step 4D (paired retraining) with repeated-split intervals; if not possible, support the deployer's Step 4L probe.",XGB,native,AMBER
+Deploying institution,Before go-live,Recalibrate globally on local data (Section S4 gives the sample size needed); use group-specific calibration only where groups have enough events.,XGB,native,AMBER
+Interface and informatics team,First,Verify every input against its local source system (missingness and distribution per input versus the developer's) before any performance review.,XGB,native,AMBER
+Deploying institution,After go-live,"Repeat Steps 1-3, the subgroup audit and calibration after changes in source systems, ordering practice or case mix.",XGB,native,AMBER
+Model developer or vendor,Before release,"Publish Steps 1-3 by subgroup (missingness rates, adjusted differences, leakage AUROC with interval) in the model documentation.",LR,indicators,AMBER
+Deploying institution,Before go-live,"Re-run Steps 1-3 on local data; they need only the model input table, demographics and case-mix fields.",LR,indicators,AMBER
+Clinical ordering leads,Before go-live,"Review ordering pathways for the tests with the largest adjusted differences (for example blood gases, coagulation, liver panel) with the clinicians who order them.",LR,indicators,AMBER
+Governance committee,Decision,Deploy only with monitoring of subgroup sensitivity and alert rates; set a re-audit date (for example 3 months).,LR,indicators,AMBER
+Model developer or vendor,Before release,"Report Step 4D (paired retraining) with repeated-split intervals; if not possible, support the deployer's Step 4L probe.",LR,indicators,AMBER
+Deploying institution,Before go-live,Recalibrate globally on local data (Section S4 gives the sample size needed); use group-specific calibration only where groups have enough events.,LR,indicators,AMBER
+Interface and informatics team,First,Verify every input against its local source system (missingness and distribution per input versus the developer's) before any performance review.,LR,indicators,AMBER
+Deploying institution,After go-live,"Repeat Steps 1-3, the subgroup audit and calibration after changes in source systems, ordering practice or case mix.",LR,indicators,AMBER

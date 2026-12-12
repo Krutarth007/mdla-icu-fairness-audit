@@ -1,0 +1,83 @@
+label,name,rows
+Non-Invasive BP,(all names),8837045
+Heart Rate,(all names),3874969
+Heart Rate,Heart Rate,3874969
+Respiratory Rate,Respiratory Rate,3509647
+Respiratory Rate,(all names),3509647
+O2 Saturation,O2 Saturation,3218345
+O2 Saturation,(all names),3218345
+Non-Invasive BP,Non-Invasive BP Diastolic,3020165
+Non-Invasive BP,Non-Invasive BP Systolic,3020124
+Temperature,(all names),2875382
+Non-Invasive BP,Non-Invasive BP Mean,2796756
+Glasgow coma score,(all names),2466312
+Invasive BP,(all names),2418004
+Temperature,Temperature (C),1106581
+Temperature,Temperature (F),1106412
+Invasive BP,Invasive BP Diastolic,843790
+Invasive BP,Invasive BP Systolic,843771
+Invasive BP,Invasive BP Mean,730443
+Sedation Scale/Score/Goal,(all names),721908
+Glasgow coma score,GCS Total,692680
+Temperature,Temperature Location,662389
+Glasgow coma score,Eyes,591916
+Glasgow coma score,Motor,591419
+Glasgow coma score,Verbal,590297
+Pain Score/Goal,(all names),568750
+O2 L/%,(all names),385535
+PA,(all names),349809
+O2 Admin Device,(all names),295332
+CVP,(all names),261652
+Pulse,(all names),210093
+Bedside Glucose,(all names),189227
+MAP (mmHg),(all names),153921
+MAP (mmHg),Value,153921
+Arterial Line MAP (mmHg),(all names),133567
+Arterial Line MAP (mmHg),Value,133567
+Delirium Scale/Score,(all names),128759
+Pain Assessment,(all names),85556
+CI,(all names),78186
+Pulse Ox  Mode,(all names),74975
+Best Motor Response,(all names),72254
+Best Verbal Response,(all names),72225
+SpO2,(all names),65129
+Best Eye Response,(all names),59258
+RASS,(all names),58997
+Mental Status Assessment,(all names),56739
+Level of Assistance,(all names),55924
+SEDATION SCORE,(all names),55105
+Neurological Assessment,(all names),52812
+Patient s Comfort/Function (Pain) GOAL At Rest,(all names),52710
+SVR,(all names),50814
+Respiratory Assessment,(all names),50697
+Eye Opening,(all names),50526
+CV/ PV Assessment,(all names),48854
+Gastrointestinal Assessment,(all names),48291
+Genitourinary Assessment,(all names),48054
+Integumentary Assessment,(all names),48008
+P.O.,(all names),47742
+Musculoskeletal Assessment,(all names),47714
+"Eye, Ear, Nose, Throat Assessment",(all names),47259
+CVP (mmHg),(all names),44379
+Motor Response,(all names),41920
+Verbal Response,(all names),41908
+End Tidal CO2,(all names),40699
+Symptoms of Delirium Present,(all names),39827
+Score (Glasgow Coma Scale),Value,39231
+Score (Glasgow Coma Scale),(all names),39231
+SVO2,(all names),38206
+CO,(all names),37610
+SV,(all names),29301
+Pain Present,(all names),24579
+Fall Risk,(all names),15185
+ICP,(all names),14765
+SVRI,(all names),13245
+ECG (secs),(all names),11173
+Electrolyte Replacement,(all names),8249
+CPP,(all names),8201
+PVR,(all names),5369
+PVRI,(all names),2563
+PAOP,(all names),1941
+IAP,(all names),63
+Impella,(all names),1
+LVAD,(all names),1

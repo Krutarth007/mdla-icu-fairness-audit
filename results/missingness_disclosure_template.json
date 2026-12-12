@@ -1,0 +1,3765 @@
+{
+ "XGB_impute": {
+  "model": "XGB (impute)",
+  "intended_use": "In-hospital mortality risk 24 hours after ICU admission (adults)",
+  "training_data": {
+   "source": "MIMIC-IV v2.2",
+   "years": "2008-2019",
+   "n_training": 35578,
+   "sites": 1
+  },
+  "inputs": [
+   {
+    "concept": "Heart rate",
+    "derived_inputs": [
+     "hr_min",
+     "hr_max",
+     "hr_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.13,
+    "missing_pct_by_race": {
+     "White": 0.15,
+     "Black": 0.09,
+     "Hispanic": 0.32,
+     "Asian": 0.0,
+     "Other": 0.0,
+     "Unknown": 0.06
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.13,
+     "Female": 0.12
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.14,
+     "Medicaid": 0.12,
+     "Other": 0.11
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "Systolic BP",
+    "derived_inputs": [
+     "sbp_min",
+     "sbp_max",
+     "sbp_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.39,
+    "missing_pct_by_race": {
+     "White": 0.38,
+     "Black": 0.4,
+     "Hispanic": 0.72,
+     "Asian": 0.1,
+     "Other": 0.29,
+     "Unknown": 0.45
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.38,
+     "Female": 0.4
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.41,
+     "Medicaid": 0.39,
+     "Other": 0.38
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "Mean arterial pressure",
+    "derived_inputs": [
+     "map_min",
+     "map_max",
+     "map_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.17,
+    "missing_pct_by_race": {
+     "White": 0.2,
+     "Black": 0.09,
+     "Hispanic": 0.4,
+     "Asian": 0.1,
+     "Other": 0.0,
+     "Unknown": 0.09
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.16,
+     "Female": 0.19
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.18,
+     "Medicaid": 0.16,
+     "Other": 0.17
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "Respiratory rate",
+    "derived_inputs": [
+     "rr_min",
+     "rr_max",
+     "rr_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.25,
+    "missing_pct_by_race": {
+     "White": 0.29,
+     "Black": 0.22,
+     "Hispanic": 0.4,
+     "Asian": 0.0,
+     "Other": 0.15,
+     "Unknown": 0.13
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.22,
+     "Female": 0.28
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.22,
+     "Medicaid": 0.23,
+     "Other": 0.28
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "SpO2",
+    "derived_inputs": [
+     "spo2_min",
+     "spo2_max",
+     "spo2_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.19,
+    "missing_pct_by_race": {
+     "White": 0.19,
+     "Black": 0.22,
+     "Hispanic": 0.4,
+     "Asian": 0.0,
+     "Other": 0.0,
+     "Unknown": 0.21
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.17,
+     "Female": 0.21
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.2,
+     "Medicaid": 0.31,
+     "Other": 0.16
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "Temperature",
+    "derived_inputs": [
+     "temp_min",
+     "temp_max",
+     "temp_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 3.27,
+    "missing_pct_by_race": {
+     "White": 3.29,
+     "Black": 1.73,
+     "Hispanic": 2.81,
+     "Asian": 2.78,
+     "Other": 3.13,
+     "Unknown": 4.5
+    },
+    "missing_pct_by_sex": {
+     "Male": 3.75,
+     "Female": 2.64
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 3.47,
+     "Medicaid": 2.1,
+     "Other": 3.27
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "GCS",
+    "derived_inputs": [
+     "gcs_min",
+     "gcs_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.46,
+    "missing_pct_by_race": {
+     "White": 0.44,
+     "Black": 0.4,
+     "Hispanic": 0.8,
+     "Asian": 0.67,
+     "Other": 0.29,
+     "Unknown": 0.54
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.47,
+     "Female": 0.45
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.5,
+     "Medicaid": 0.58,
+     "Other": 0.41
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "Creatinine",
+    "derived_inputs": [
+     "lab_creatinine"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.82,
+    "missing_pct_by_race": {
+     "White": 0.83,
+     "Black": 0.89,
+     "Hispanic": 1.2,
+     "Asian": 1.05,
+     "Other": 0.66,
+     "Unknown": 0.6
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.73,
+     "Female": 0.94
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.65,
+     "Medicaid": 0.74,
+     "Other": 0.98
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "Urea nitrogen",
+    "derived_inputs": [
+     "lab_bun"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.83,
+    "missing_pct_by_race": {
+     "White": 0.84,
+     "Black": 0.86,
+     "Hispanic": 1.2,
+     "Asian": 1.05,
+     "Other": 0.66,
+     "Unknown": 0.62
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.71,
+     "Female": 0.97
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.64,
+     "Medicaid": 0.86,
+     "Other": 0.98
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "Lactate",
+    "derived_inputs": [
+     "lab_lactate"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 30.93,
+    "missing_pct_by_race": {
+     "White": 32.17,
+     "Black": 32.66,
+     "Hispanic": 31.65,
+     "Asian": 31.03,
+     "Other": 28.43,
+     "Unknown": 23.89
+    },
+    "missing_pct_by_sex": {
+     "Male": 28.12,
+     "Female": 34.54
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 30.2,
+     "Medicaid": 29.27,
+     "Other": 31.8
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "Haemoglobin",
+    "derived_inputs": [
+     "lab_hemoglobin"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.94,
+    "missing_pct_by_race": {
+     "White": 0.94,
+     "Black": 1.17,
+     "Hispanic": 1.2,
+     "Asian": 1.92,
+     "Other": 0.87,
+     "Unknown": 0.56
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.83,
+     "Female": 1.09
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.73,
+     "Medicaid": 0.94,
+     "Other": 1.13
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "Haematocrit",
+    "derived_inputs": [
+     "lab_hematocrit"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.87,
+    "missing_pct_by_race": {
+     "White": 0.87,
+     "Black": 1.08,
+     "Hispanic": 1.12,
+     "Asian": 1.63,
+     "Other": 0.87,
+     "Unknown": 0.47
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.77,
+     "Female": 0.99
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.66,
+     "Medicaid": 0.82,
+     "Other": 1.05
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "Platelets",
+    "derived_inputs": [
+     "lab_platelets"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.93,
+    "missing_pct_by_race": {
+     "White": 0.92,
+     "Black": 1.17,
+     "Hispanic": 1.2,
+     "Asian": 1.63,
+     "Other": 0.87,
+     "Unknown": 0.58
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.81,
+     "Female": 1.07
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.74,
+     "Medicaid": 0.86,
+     "Other": 1.1
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "White cell count",
+    "derived_inputs": [
+     "lab_wbc"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.95,
+    "missing_pct_by_race": {
+     "White": 0.95,
+     "Black": 1.23,
+     "Hispanic": 1.2,
+     "Asian": 1.72,
+     "Other": 0.8,
+     "Unknown": 0.56
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.83,
+     "Female": 1.11
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.75,
+     "Medicaid": 0.9,
+     "Other": 1.13
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "Sodium",
+    "derived_inputs": [
+     "lab_sodium"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.18,
+    "missing_pct_by_race": {
+     "White": 1.12,
+     "Black": 1.11,
+     "Hispanic": 1.37,
+     "Asian": 1.34,
+     "Other": 1.46,
+     "Unknown": 1.39
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.1,
+     "Female": 1.28
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.98,
+     "Medicaid": 1.13,
+     "Other": 1.36
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "Potassium",
+    "derived_inputs": [
+     "lab_potassium"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.25,
+    "missing_pct_by_race": {
+     "White": 1.19,
+     "Black": 1.11,
+     "Hispanic": 1.45,
+     "Asian": 1.34,
+     "Other": 1.46,
+     "Unknown": 1.48
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.17,
+     "Female": 1.34
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 1.02,
+     "Medicaid": 1.09,
+     "Other": 1.46
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "Bicarbonate",
+    "derived_inputs": [
+     "lab_bicarbonate"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.19,
+    "missing_pct_by_race": {
+     "White": 1.1,
+     "Black": 1.17,
+     "Hispanic": 1.37,
+     "Asian": 1.44,
+     "Other": 1.53,
+     "Unknown": 1.5
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.1,
+     "Female": 1.31
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.98,
+     "Medicaid": 1.21,
+     "Other": 1.38
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "Chloride",
+    "derived_inputs": [
+     "lab_chloride"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.17,
+    "missing_pct_by_race": {
+     "White": 1.1,
+     "Black": 1.14,
+     "Hispanic": 1.37,
+     "Asian": 1.44,
+     "Other": 1.46,
+     "Unknown": 1.39
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.07,
+     "Female": 1.3
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.96,
+     "Medicaid": 1.13,
+     "Other": 1.36
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "Glucose",
+    "derived_inputs": [
+     "lab_glucose"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.54,
+    "missing_pct_by_race": {
+     "White": 1.5,
+     "Black": 1.29,
+     "Hispanic": 1.69,
+     "Asian": 1.44,
+     "Other": 1.46,
+     "Unknown": 1.95
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.52,
+     "Female": 1.57
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 1.26,
+     "Medicaid": 1.33,
+     "Other": 1.82
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "PaO2",
+    "derived_inputs": [
+     "lab_pao2"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.03,
+    "missing_pct_by_race": {
+     "White": 51.23,
+     "Black": 58.72,
+     "Hispanic": 52.45,
+     "Asian": 53.74,
+     "Other": 48.76,
+     "Unknown": 36.7
+    },
+    "missing_pct_by_sex": {
+     "Male": 46.75,
+     "Female": 54.25
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.36,
+     "Medicaid": 50.74,
+     "Other": 49.64
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "PaCO2",
+    "derived_inputs": [
+     "lab_paco2"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.03,
+    "missing_pct_by_race": {
+     "White": 51.23,
+     "Black": 58.78,
+     "Hispanic": 52.53,
+     "Asian": 53.74,
+     "Other": 48.76,
+     "Unknown": 36.7
+    },
+    "missing_pct_by_sex": {
+     "Male": 46.76,
+     "Female": 54.26
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.35,
+     "Medicaid": 50.82,
+     "Other": 49.65
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "pH (arterial)",
+    "derived_inputs": [
+     "lab_ph"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 48.96,
+    "missing_pct_by_race": {
+     "White": 50.24,
+     "Black": 57.52,
+     "Hispanic": 51.0,
+     "Asian": 52.78,
+     "Other": 47.01,
+     "Unknown": 35.6
+    },
+    "missing_pct_by_sex": {
+     "Male": 45.73,
+     "Female": 53.12
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 49.43,
+     "Medicaid": 49.49,
+     "Other": 48.48
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "ALT",
+    "derived_inputs": [
+     "lab_alt"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.58,
+    "missing_pct_by_race": {
+     "White": 53.26,
+     "Black": 43.96,
+     "Hispanic": 48.19,
+     "Asian": 47.8,
+     "Other": 49.34,
+     "Unknown": 43.08
+    },
+    "missing_pct_by_sex": {
+     "Male": 50.13,
+     "Female": 51.17
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.59,
+     "Medicaid": 40.06,
+     "Other": 52.1
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "AST",
+    "derived_inputs": [
+     "lab_ast"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.44,
+    "missing_pct_by_race": {
+     "White": 53.09,
+     "Black": 43.78,
+     "Hispanic": 47.95,
+     "Asian": 47.61,
+     "Other": 49.2,
+     "Unknown": 43.06
+    },
+    "missing_pct_by_sex": {
+     "Male": 49.98,
+     "Female": 51.02
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.41,
+     "Medicaid": 39.95,
+     "Other": 51.98
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "Bilirubin",
+    "derived_inputs": [
+     "lab_bilirubin"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.99,
+    "missing_pct_by_race": {
+     "White": 53.66,
+     "Black": 44.09,
+     "Hispanic": 48.92,
+     "Asian": 47.61,
+     "Other": 50.0,
+     "Unknown": 43.68
+    },
+    "missing_pct_by_sex": {
+     "Male": 50.53,
+     "Female": 51.59
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.84,
+     "Medicaid": 40.72,
+     "Other": 52.61
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "Albumin",
+    "derived_inputs": [
+     "lab_albumin"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 62.28,
+    "missing_pct_by_race": {
+     "White": 64.47,
+     "Black": 57.98,
+     "Hispanic": 58.63,
+     "Asian": 60.44,
+     "Other": 62.97,
+     "Unknown": 55.18
+    },
+    "missing_pct_by_sex": {
+     "Male": 62.25,
+     "Female": 62.31
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 62.82,
+     "Medicaid": 52.3,
+     "Other": 63.25
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "INR",
+    "derived_inputs": [
+     "lab_inr"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 9.91,
+    "missing_pct_by_race": {
+     "White": 10.07,
+     "Black": 15.06,
+     "Hispanic": 12.05,
+     "Asian": 9.96,
+     "Other": 8.75,
+     "Unknown": 5.29
+    },
+    "missing_pct_by_sex": {
+     "Male": 8.51,
+     "Female": 11.73
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 9.18,
+     "Medicaid": 11.5,
+     "Other": 10.31
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "PTT",
+    "derived_inputs": [
+     "lab_ptt"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 10.45,
+    "missing_pct_by_race": {
+     "White": 10.57,
+     "Black": 16.05,
+     "Hispanic": 12.37,
+     "Asian": 10.63,
+     "Other": 9.04,
+     "Unknown": 5.81
+    },
+    "missing_pct_by_sex": {
+     "Male": 9.02,
+     "Female": 12.3
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 9.78,
+     "Medicaid": 12.0,
+     "Other": 10.8
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "Urine output",
+    "derived_inputs": [
+     "urine_output_24h"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 2.71,
+    "missing_pct_by_race": {
+     "White": 2.47,
+     "Black": 5.3,
+     "Hispanic": 3.37,
+     "Asian": 2.87,
+     "Other": 2.55,
+     "Unknown": 1.95
+    },
+    "missing_pct_by_sex": {
+     "Male": 2.41,
+     "Female": 3.1
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 3.34,
+     "Medicaid": 2.49,
+     "Other": 2.2
+    },
+    "handling": "training-median imputation; absence not visible to the model"
+   },
+   {
+    "concept": "Troponin",
+    "derived_inputs": [],
+    "used_by_model": false,
+    "missing_pct_training": 77.99,
+    "missing_pct_by_race": {
+     "White": 78.84,
+     "Black": 74.71,
+     "Hispanic": 84.26,
+     "Asian": 81.03,
+     "Other": 79.52,
+     "Unknown": 73.07
+    },
+    "missing_pct_by_sex": {
+     "Male": 77.28,
+     "Female": 78.91
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 72.0,
+     "Medicaid": 85.78,
+     "Other": 82.01
+    },
+    "handling": "not a model input (audited only)"
+   }
+  ],
+  "missingness_leakage": {
+   "race_macro_auroc_95ci": [
+    0.5553,
+    0.5471,
+    0.5601
+   ],
+   "race_permutation_null_q95": 0.5061,
+   "race_beyond_context_delta_auroc_95ci": [
+    0.0,
+    -0.0009,
+    0.0016
+   ],
+   "insurance_macro_auroc_95ci": [
+    0.5722,
+    0.5668,
+    0.576
+   ]
+  },
+  "step4D_vs_model_without_access": null,
+  "step4D_threshold_mode": "matched alert budget",
+  "performance_by_missingness_burden": [
+   {
+    "burden": "0-2",
+    "n": 1772,
+    "auroc": 0.8706,
+    "ece": 0.0354,
+    "sens": 0.9152,
+    "flag_rate": 0.4836
+   },
+   {
+    "burden": "3-5",
+    "n": 3631,
+    "auroc": 0.9034,
+    "ece": 0.0076,
+    "sens": 0.759,
+    "flag_rate": 0.1641
+   },
+   {
+    "burden": "6-9",
+    "n": 1927,
+    "auroc": 0.9152,
+    "ece": 0.008,
+    "sens": 0.6224,
+    "flag_rate": 0.0898
+   },
+   {
+    "burden": "10+",
+    "n": 295,
+    "auroc": 0.9419,
+    "ece": 0.035,
+    "sens": 0.6897,
+    "flag_rate": 0.1153
+   }
+  ],
+  "threshold": 0.1065,
+  "recommended_local_checks": [
+   "feature-mapping verification",
+   "MDLA Steps 1-3 on local data",
+   "Step 4L probe",
+   "subgroup performance at the local threshold",
+   "local calibration"
+  ]
+ },
+ "XGB_indicators": {
+  "model": "XGB (indicators)",
+  "intended_use": "In-hospital mortality risk 24 hours after ICU admission (adults)",
+  "training_data": {
+   "source": "MIMIC-IV v2.2",
+   "years": "2008-2019",
+   "n_training": 35578,
+   "sites": 1
+  },
+  "inputs": [
+   {
+    "concept": "Heart rate",
+    "derived_inputs": [
+     "hr_min",
+     "hr_max",
+     "hr_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.13,
+    "missing_pct_by_race": {
+     "White": 0.15,
+     "Black": 0.09,
+     "Hispanic": 0.32,
+     "Asian": 0.0,
+     "Other": 0.0,
+     "Unknown": 0.06
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.13,
+     "Female": 0.12
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.14,
+     "Medicaid": 0.12,
+     "Other": 0.11
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Systolic BP",
+    "derived_inputs": [
+     "sbp_min",
+     "sbp_max",
+     "sbp_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.39,
+    "missing_pct_by_race": {
+     "White": 0.38,
+     "Black": 0.4,
+     "Hispanic": 0.72,
+     "Asian": 0.1,
+     "Other": 0.29,
+     "Unknown": 0.45
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.38,
+     "Female": 0.4
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.41,
+     "Medicaid": 0.39,
+     "Other": 0.38
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Mean arterial pressure",
+    "derived_inputs": [
+     "map_min",
+     "map_max",
+     "map_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.17,
+    "missing_pct_by_race": {
+     "White": 0.2,
+     "Black": 0.09,
+     "Hispanic": 0.4,
+     "Asian": 0.1,
+     "Other": 0.0,
+     "Unknown": 0.09
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.16,
+     "Female": 0.19
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.18,
+     "Medicaid": 0.16,
+     "Other": 0.17
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Respiratory rate",
+    "derived_inputs": [
+     "rr_min",
+     "rr_max",
+     "rr_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.25,
+    "missing_pct_by_race": {
+     "White": 0.29,
+     "Black": 0.22,
+     "Hispanic": 0.4,
+     "Asian": 0.0,
+     "Other": 0.15,
+     "Unknown": 0.13
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.22,
+     "Female": 0.28
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.22,
+     "Medicaid": 0.23,
+     "Other": 0.28
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "SpO2",
+    "derived_inputs": [
+     "spo2_min",
+     "spo2_max",
+     "spo2_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.19,
+    "missing_pct_by_race": {
+     "White": 0.19,
+     "Black": 0.22,
+     "Hispanic": 0.4,
+     "Asian": 0.0,
+     "Other": 0.0,
+     "Unknown": 0.21
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.17,
+     "Female": 0.21
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.2,
+     "Medicaid": 0.31,
+     "Other": 0.16
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Temperature",
+    "derived_inputs": [
+     "temp_min",
+     "temp_max",
+     "temp_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 3.27,
+    "missing_pct_by_race": {
+     "White": 3.29,
+     "Black": 1.73,
+     "Hispanic": 2.81,
+     "Asian": 2.78,
+     "Other": 3.13,
+     "Unknown": 4.5
+    },
+    "missing_pct_by_sex": {
+     "Male": 3.75,
+     "Female": 2.64
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 3.47,
+     "Medicaid": 2.1,
+     "Other": 3.27
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "GCS",
+    "derived_inputs": [
+     "gcs_min",
+     "gcs_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.46,
+    "missing_pct_by_race": {
+     "White": 0.44,
+     "Black": 0.4,
+     "Hispanic": 0.8,
+     "Asian": 0.67,
+     "Other": 0.29,
+     "Unknown": 0.54
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.47,
+     "Female": 0.45
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.5,
+     "Medicaid": 0.58,
+     "Other": 0.41
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Creatinine",
+    "derived_inputs": [
+     "lab_creatinine"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.82,
+    "missing_pct_by_race": {
+     "White": 0.83,
+     "Black": 0.89,
+     "Hispanic": 1.2,
+     "Asian": 1.05,
+     "Other": 0.66,
+     "Unknown": 0.6
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.73,
+     "Female": 0.94
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.65,
+     "Medicaid": 0.74,
+     "Other": 0.98
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Urea nitrogen",
+    "derived_inputs": [
+     "lab_bun"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.83,
+    "missing_pct_by_race": {
+     "White": 0.84,
+     "Black": 0.86,
+     "Hispanic": 1.2,
+     "Asian": 1.05,
+     "Other": 0.66,
+     "Unknown": 0.62
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.71,
+     "Female": 0.97
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.64,
+     "Medicaid": 0.86,
+     "Other": 0.98
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Lactate",
+    "derived_inputs": [
+     "lab_lactate"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 30.93,
+    "missing_pct_by_race": {
+     "White": 32.17,
+     "Black": 32.66,
+     "Hispanic": 31.65,
+     "Asian": 31.03,
+     "Other": 28.43,
+     "Unknown": 23.89
+    },
+    "missing_pct_by_sex": {
+     "Male": 28.12,
+     "Female": 34.54
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 30.2,
+     "Medicaid": 29.27,
+     "Other": 31.8
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Haemoglobin",
+    "derived_inputs": [
+     "lab_hemoglobin"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.94,
+    "missing_pct_by_race": {
+     "White": 0.94,
+     "Black": 1.17,
+     "Hispanic": 1.2,
+     "Asian": 1.92,
+     "Other": 0.87,
+     "Unknown": 0.56
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.83,
+     "Female": 1.09
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.73,
+     "Medicaid": 0.94,
+     "Other": 1.13
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Haematocrit",
+    "derived_inputs": [
+     "lab_hematocrit"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.87,
+    "missing_pct_by_race": {
+     "White": 0.87,
+     "Black": 1.08,
+     "Hispanic": 1.12,
+     "Asian": 1.63,
+     "Other": 0.87,
+     "Unknown": 0.47
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.77,
+     "Female": 0.99
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.66,
+     "Medicaid": 0.82,
+     "Other": 1.05
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Platelets",
+    "derived_inputs": [
+     "lab_platelets"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.93,
+    "missing_pct_by_race": {
+     "White": 0.92,
+     "Black": 1.17,
+     "Hispanic": 1.2,
+     "Asian": 1.63,
+     "Other": 0.87,
+     "Unknown": 0.58
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.81,
+     "Female": 1.07
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.74,
+     "Medicaid": 0.86,
+     "Other": 1.1
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "White cell count",
+    "derived_inputs": [
+     "lab_wbc"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.95,
+    "missing_pct_by_race": {
+     "White": 0.95,
+     "Black": 1.23,
+     "Hispanic": 1.2,
+     "Asian": 1.72,
+     "Other": 0.8,
+     "Unknown": 0.56
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.83,
+     "Female": 1.11
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.75,
+     "Medicaid": 0.9,
+     "Other": 1.13
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Sodium",
+    "derived_inputs": [
+     "lab_sodium"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.18,
+    "missing_pct_by_race": {
+     "White": 1.12,
+     "Black": 1.11,
+     "Hispanic": 1.37,
+     "Asian": 1.34,
+     "Other": 1.46,
+     "Unknown": 1.39
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.1,
+     "Female": 1.28
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.98,
+     "Medicaid": 1.13,
+     "Other": 1.36
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Potassium",
+    "derived_inputs": [
+     "lab_potassium"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.25,
+    "missing_pct_by_race": {
+     "White": 1.19,
+     "Black": 1.11,
+     "Hispanic": 1.45,
+     "Asian": 1.34,
+     "Other": 1.46,
+     "Unknown": 1.48
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.17,
+     "Female": 1.34
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 1.02,
+     "Medicaid": 1.09,
+     "Other": 1.46
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Bicarbonate",
+    "derived_inputs": [
+     "lab_bicarbonate"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.19,
+    "missing_pct_by_race": {
+     "White": 1.1,
+     "Black": 1.17,
+     "Hispanic": 1.37,
+     "Asian": 1.44,
+     "Other": 1.53,
+     "Unknown": 1.5
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.1,
+     "Female": 1.31
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.98,
+     "Medicaid": 1.21,
+     "Other": 1.38
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Chloride",
+    "derived_inputs": [
+     "lab_chloride"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.17,
+    "missing_pct_by_race": {
+     "White": 1.1,
+     "Black": 1.14,
+     "Hispanic": 1.37,
+     "Asian": 1.44,
+     "Other": 1.46,
+     "Unknown": 1.39
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.07,
+     "Female": 1.3
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.96,
+     "Medicaid": 1.13,
+     "Other": 1.36
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Glucose",
+    "derived_inputs": [
+     "lab_glucose"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.54,
+    "missing_pct_by_race": {
+     "White": 1.5,
+     "Black": 1.29,
+     "Hispanic": 1.69,
+     "Asian": 1.44,
+     "Other": 1.46,
+     "Unknown": 1.95
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.52,
+     "Female": 1.57
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 1.26,
+     "Medicaid": 1.33,
+     "Other": 1.82
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "PaO2",
+    "derived_inputs": [
+     "lab_pao2"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.03,
+    "missing_pct_by_race": {
+     "White": 51.23,
+     "Black": 58.72,
+     "Hispanic": 52.45,
+     "Asian": 53.74,
+     "Other": 48.76,
+     "Unknown": 36.7
+    },
+    "missing_pct_by_sex": {
+     "Male": 46.75,
+     "Female": 54.25
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.36,
+     "Medicaid": 50.74,
+     "Other": 49.64
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "PaCO2",
+    "derived_inputs": [
+     "lab_paco2"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.03,
+    "missing_pct_by_race": {
+     "White": 51.23,
+     "Black": 58.78,
+     "Hispanic": 52.53,
+     "Asian": 53.74,
+     "Other": 48.76,
+     "Unknown": 36.7
+    },
+    "missing_pct_by_sex": {
+     "Male": 46.76,
+     "Female": 54.26
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.35,
+     "Medicaid": 50.82,
+     "Other": 49.65
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "pH (arterial)",
+    "derived_inputs": [
+     "lab_ph"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 48.96,
+    "missing_pct_by_race": {
+     "White": 50.24,
+     "Black": 57.52,
+     "Hispanic": 51.0,
+     "Asian": 52.78,
+     "Other": 47.01,
+     "Unknown": 35.6
+    },
+    "missing_pct_by_sex": {
+     "Male": 45.73,
+     "Female": 53.12
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 49.43,
+     "Medicaid": 49.49,
+     "Other": 48.48
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "ALT",
+    "derived_inputs": [
+     "lab_alt"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.58,
+    "missing_pct_by_race": {
+     "White": 53.26,
+     "Black": 43.96,
+     "Hispanic": 48.19,
+     "Asian": 47.8,
+     "Other": 49.34,
+     "Unknown": 43.08
+    },
+    "missing_pct_by_sex": {
+     "Male": 50.13,
+     "Female": 51.17
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.59,
+     "Medicaid": 40.06,
+     "Other": 52.1
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "AST",
+    "derived_inputs": [
+     "lab_ast"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.44,
+    "missing_pct_by_race": {
+     "White": 53.09,
+     "Black": 43.78,
+     "Hispanic": 47.95,
+     "Asian": 47.61,
+     "Other": 49.2,
+     "Unknown": 43.06
+    },
+    "missing_pct_by_sex": {
+     "Male": 49.98,
+     "Female": 51.02
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.41,
+     "Medicaid": 39.95,
+     "Other": 51.98
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Bilirubin",
+    "derived_inputs": [
+     "lab_bilirubin"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.99,
+    "missing_pct_by_race": {
+     "White": 53.66,
+     "Black": 44.09,
+     "Hispanic": 48.92,
+     "Asian": 47.61,
+     "Other": 50.0,
+     "Unknown": 43.68
+    },
+    "missing_pct_by_sex": {
+     "Male": 50.53,
+     "Female": 51.59
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.84,
+     "Medicaid": 40.72,
+     "Other": 52.61
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Albumin",
+    "derived_inputs": [
+     "lab_albumin"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 62.28,
+    "missing_pct_by_race": {
+     "White": 64.47,
+     "Black": 57.98,
+     "Hispanic": 58.63,
+     "Asian": 60.44,
+     "Other": 62.97,
+     "Unknown": 55.18
+    },
+    "missing_pct_by_sex": {
+     "Male": 62.25,
+     "Female": 62.31
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 62.82,
+     "Medicaid": 52.3,
+     "Other": 63.25
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "INR",
+    "derived_inputs": [
+     "lab_inr"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 9.91,
+    "missing_pct_by_race": {
+     "White": 10.07,
+     "Black": 15.06,
+     "Hispanic": 12.05,
+     "Asian": 9.96,
+     "Other": 8.75,
+     "Unknown": 5.29
+    },
+    "missing_pct_by_sex": {
+     "Male": 8.51,
+     "Female": 11.73
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 9.18,
+     "Medicaid": 11.5,
+     "Other": 10.31
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "PTT",
+    "derived_inputs": [
+     "lab_ptt"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 10.45,
+    "missing_pct_by_race": {
+     "White": 10.57,
+     "Black": 16.05,
+     "Hispanic": 12.37,
+     "Asian": 10.63,
+     "Other": 9.04,
+     "Unknown": 5.81
+    },
+    "missing_pct_by_sex": {
+     "Male": 9.02,
+     "Female": 12.3
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 9.78,
+     "Medicaid": 12.0,
+     "Other": 10.8
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Urine output",
+    "derived_inputs": [
+     "urine_output_24h"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 2.71,
+    "missing_pct_by_race": {
+     "White": 2.47,
+     "Black": 5.3,
+     "Hispanic": 3.37,
+     "Asian": 2.87,
+     "Other": 2.55,
+     "Unknown": 1.95
+    },
+    "missing_pct_by_sex": {
+     "Male": 2.41,
+     "Female": 3.1
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 3.34,
+     "Medicaid": 2.49,
+     "Other": 2.2
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Troponin",
+    "derived_inputs": [],
+    "used_by_model": false,
+    "missing_pct_training": 77.99,
+    "missing_pct_by_race": {
+     "White": 78.84,
+     "Black": 74.71,
+     "Hispanic": 84.26,
+     "Asian": 81.03,
+     "Other": 79.52,
+     "Unknown": 73.07
+    },
+    "missing_pct_by_sex": {
+     "Male": 77.28,
+     "Female": 78.91
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 72.0,
+     "Medicaid": 85.78,
+     "Other": 82.01
+    },
+    "handling": "not a model input (audited only)"
+   }
+  ],
+  "missingness_leakage": {
+   "race_macro_auroc_95ci": [
+    0.5553,
+    0.5471,
+    0.5601
+   ],
+   "race_permutation_null_q95": 0.5061,
+   "race_beyond_context_delta_auroc_95ci": [
+    0.0,
+    -0.0009,
+    0.0016
+   ],
+   "insurance_macro_auroc_95ci": [
+    0.5722,
+    0.5668,
+    0.576
+   ]
+  },
+  "step4D_vs_model_without_access": {
+   "d_sens": {
+    "Asian": [
+     0.013,
+     -0.0435,
+     0.0663
+    ],
+    "Black": [
+     0.0179,
+     -0.0272,
+     0.0714
+    ],
+    "Hispanic": [
+     0.0,
+     -0.0897,
+     0.0588
+    ],
+    "White": [
+     -0.0004,
+     -0.0164,
+     0.0129
+    ]
+   },
+   "dd_sens_vs_ref": {
+    "Asian": [
+     0.0135,
+     -0.0415,
+     0.081
+    ],
+    "Black": [
+     0.0183,
+     -0.0333,
+     0.0685
+    ],
+    "Hispanic": [
+     0.0004,
+     -0.0902,
+     0.0742
+    ]
+   },
+   "flips_per_1000": {
+    "Asian": [
+     27.13,
+     13.4529,
+     49.3274
+    ],
+    "Black": [
+     30.5316,
+     20.0431,
+     38.8649
+    ],
+    "Hispanic": [
+     23.5955,
+     11.236,
+     39.4195
+    ],
+    "White": [
+     30.9718,
+     25.8115,
+     36.6278
+    ]
+   },
+   "dd_flips_per_1000_vs_ref": {
+    "Asian": [
+     -3.8418,
+     -17.6307,
+     18.1369
+    ],
+    "Black": [
+     -0.4402,
+     -12.2393,
+     7.128
+    ],
+    "Hispanic": [
+     -7.3763,
+     -19.7547,
+     8.71
+    ]
+   },
+   "d_auroc": {
+    "Asian": [
+     0.0007,
+     -0.0081,
+     0.0123
+    ],
+    "Black": [
+     0.0012,
+     -0.0038,
+     0.0054
+    ],
+    "Hispanic": [
+     -0.0015,
+     -0.0102,
+     0.0056
+    ],
+    "White": [
+     0.0013,
+     -0.0006,
+     0.0034
+    ]
+   }
+  },
+  "step4D_threshold_mode": "matched alert budget",
+  "performance_by_missingness_burden": [
+   {
+    "burden": "0-2",
+    "n": 1772,
+    "auroc": 0.8711,
+    "ece": 0.0359,
+    "sens": 0.9127,
+    "flag_rate": 0.4656
+   },
+   {
+    "burden": "3-5",
+    "n": 3631,
+    "auroc": 0.9067,
+    "ece": 0.0069,
+    "sens": 0.7189,
+    "flag_rate": 0.1501
+   },
+   {
+    "burden": "6-9",
+    "n": 1927,
+    "auroc": 0.9137,
+    "ece": 0.0076,
+    "sens": 0.6429,
+    "flag_rate": 0.0903
+   },
+   {
+    "burden": "10+",
+    "n": 295,
+    "auroc": 0.9388,
+    "ece": 0.0267,
+    "sens": 0.7241,
+    "flag_rate": 0.1254
+   }
+  ],
+  "threshold": 0.1179,
+  "recommended_local_checks": [
+   "feature-mapping verification",
+   "MDLA Steps 1-3 on local data",
+   "Step 4L probe",
+   "subgroup performance at the local threshold",
+   "local calibration"
+  ]
+ },
+ "XGB_native": {
+  "model": "XGB (native)",
+  "intended_use": "In-hospital mortality risk 24 hours after ICU admission (adults)",
+  "training_data": {
+   "source": "MIMIC-IV v2.2",
+   "years": "2008-2019",
+   "n_training": 35578,
+   "sites": 1
+  },
+  "inputs": [
+   {
+    "concept": "Heart rate",
+    "derived_inputs": [
+     "hr_min",
+     "hr_max",
+     "hr_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.13,
+    "missing_pct_by_race": {
+     "White": 0.15,
+     "Black": 0.09,
+     "Hispanic": 0.32,
+     "Asian": 0.0,
+     "Other": 0.0,
+     "Unknown": 0.06
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.13,
+     "Female": 0.12
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.14,
+     "Medicaid": 0.12,
+     "Other": 0.11
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "Systolic BP",
+    "derived_inputs": [
+     "sbp_min",
+     "sbp_max",
+     "sbp_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.39,
+    "missing_pct_by_race": {
+     "White": 0.38,
+     "Black": 0.4,
+     "Hispanic": 0.72,
+     "Asian": 0.1,
+     "Other": 0.29,
+     "Unknown": 0.45
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.38,
+     "Female": 0.4
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.41,
+     "Medicaid": 0.39,
+     "Other": 0.38
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "Mean arterial pressure",
+    "derived_inputs": [
+     "map_min",
+     "map_max",
+     "map_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.17,
+    "missing_pct_by_race": {
+     "White": 0.2,
+     "Black": 0.09,
+     "Hispanic": 0.4,
+     "Asian": 0.1,
+     "Other": 0.0,
+     "Unknown": 0.09
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.16,
+     "Female": 0.19
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.18,
+     "Medicaid": 0.16,
+     "Other": 0.17
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "Respiratory rate",
+    "derived_inputs": [
+     "rr_min",
+     "rr_max",
+     "rr_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.25,
+    "missing_pct_by_race": {
+     "White": 0.29,
+     "Black": 0.22,
+     "Hispanic": 0.4,
+     "Asian": 0.0,
+     "Other": 0.15,
+     "Unknown": 0.13
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.22,
+     "Female": 0.28
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.22,
+     "Medicaid": 0.23,
+     "Other": 0.28
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "SpO2",
+    "derived_inputs": [
+     "spo2_min",
+     "spo2_max",
+     "spo2_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.19,
+    "missing_pct_by_race": {
+     "White": 0.19,
+     "Black": 0.22,
+     "Hispanic": 0.4,
+     "Asian": 0.0,
+     "Other": 0.0,
+     "Unknown": 0.21
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.17,
+     "Female": 0.21
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.2,
+     "Medicaid": 0.31,
+     "Other": 0.16
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "Temperature",
+    "derived_inputs": [
+     "temp_min",
+     "temp_max",
+     "temp_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 3.27,
+    "missing_pct_by_race": {
+     "White": 3.29,
+     "Black": 1.73,
+     "Hispanic": 2.81,
+     "Asian": 2.78,
+     "Other": 3.13,
+     "Unknown": 4.5
+    },
+    "missing_pct_by_sex": {
+     "Male": 3.75,
+     "Female": 2.64
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 3.47,
+     "Medicaid": 2.1,
+     "Other": 3.27
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "GCS",
+    "derived_inputs": [
+     "gcs_min",
+     "gcs_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.46,
+    "missing_pct_by_race": {
+     "White": 0.44,
+     "Black": 0.4,
+     "Hispanic": 0.8,
+     "Asian": 0.67,
+     "Other": 0.29,
+     "Unknown": 0.54
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.47,
+     "Female": 0.45
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.5,
+     "Medicaid": 0.58,
+     "Other": 0.41
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "Creatinine",
+    "derived_inputs": [
+     "lab_creatinine"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.82,
+    "missing_pct_by_race": {
+     "White": 0.83,
+     "Black": 0.89,
+     "Hispanic": 1.2,
+     "Asian": 1.05,
+     "Other": 0.66,
+     "Unknown": 0.6
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.73,
+     "Female": 0.94
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.65,
+     "Medicaid": 0.74,
+     "Other": 0.98
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "Urea nitrogen",
+    "derived_inputs": [
+     "lab_bun"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.83,
+    "missing_pct_by_race": {
+     "White": 0.84,
+     "Black": 0.86,
+     "Hispanic": 1.2,
+     "Asian": 1.05,
+     "Other": 0.66,
+     "Unknown": 0.62
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.71,
+     "Female": 0.97
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.64,
+     "Medicaid": 0.86,
+     "Other": 0.98
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "Lactate",
+    "derived_inputs": [
+     "lab_lactate"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 30.93,
+    "missing_pct_by_race": {
+     "White": 32.17,
+     "Black": 32.66,
+     "Hispanic": 31.65,
+     "Asian": 31.03,
+     "Other": 28.43,
+     "Unknown": 23.89
+    },
+    "missing_pct_by_sex": {
+     "Male": 28.12,
+     "Female": 34.54
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 30.2,
+     "Medicaid": 29.27,
+     "Other": 31.8
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "Haemoglobin",
+    "derived_inputs": [
+     "lab_hemoglobin"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.94,
+    "missing_pct_by_race": {
+     "White": 0.94,
+     "Black": 1.17,
+     "Hispanic": 1.2,
+     "Asian": 1.92,
+     "Other": 0.87,
+     "Unknown": 0.56
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.83,
+     "Female": 1.09
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.73,
+     "Medicaid": 0.94,
+     "Other": 1.13
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "Haematocrit",
+    "derived_inputs": [
+     "lab_hematocrit"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.87,
+    "missing_pct_by_race": {
+     "White": 0.87,
+     "Black": 1.08,
+     "Hispanic": 1.12,
+     "Asian": 1.63,
+     "Other": 0.87,
+     "Unknown": 0.47
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.77,
+     "Female": 0.99
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.66,
+     "Medicaid": 0.82,
+     "Other": 1.05
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "Platelets",
+    "derived_inputs": [
+     "lab_platelets"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.93,
+    "missing_pct_by_race": {
+     "White": 0.92,
+     "Black": 1.17,
+     "Hispanic": 1.2,
+     "Asian": 1.63,
+     "Other": 0.87,
+     "Unknown": 0.58
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.81,
+     "Female": 1.07
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.74,
+     "Medicaid": 0.86,
+     "Other": 1.1
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "White cell count",
+    "derived_inputs": [
+     "lab_wbc"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.95,
+    "missing_pct_by_race": {
+     "White": 0.95,
+     "Black": 1.23,
+     "Hispanic": 1.2,
+     "Asian": 1.72,
+     "Other": 0.8,
+     "Unknown": 0.56
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.83,
+     "Female": 1.11
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.75,
+     "Medicaid": 0.9,
+     "Other": 1.13
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "Sodium",
+    "derived_inputs": [
+     "lab_sodium"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.18,
+    "missing_pct_by_race": {
+     "White": 1.12,
+     "Black": 1.11,
+     "Hispanic": 1.37,
+     "Asian": 1.34,
+     "Other": 1.46,
+     "Unknown": 1.39
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.1,
+     "Female": 1.28
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.98,
+     "Medicaid": 1.13,
+     "Other": 1.36
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "Potassium",
+    "derived_inputs": [
+     "lab_potassium"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.25,
+    "missing_pct_by_race": {
+     "White": 1.19,
+     "Black": 1.11,
+     "Hispanic": 1.45,
+     "Asian": 1.34,
+     "Other": 1.46,
+     "Unknown": 1.48
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.17,
+     "Female": 1.34
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 1.02,
+     "Medicaid": 1.09,
+     "Other": 1.46
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "Bicarbonate",
+    "derived_inputs": [
+     "lab_bicarbonate"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.19,
+    "missing_pct_by_race": {
+     "White": 1.1,
+     "Black": 1.17,
+     "Hispanic": 1.37,
+     "Asian": 1.44,
+     "Other": 1.53,
+     "Unknown": 1.5
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.1,
+     "Female": 1.31
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.98,
+     "Medicaid": 1.21,
+     "Other": 1.38
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "Chloride",
+    "derived_inputs": [
+     "lab_chloride"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.17,
+    "missing_pct_by_race": {
+     "White": 1.1,
+     "Black": 1.14,
+     "Hispanic": 1.37,
+     "Asian": 1.44,
+     "Other": 1.46,
+     "Unknown": 1.39
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.07,
+     "Female": 1.3
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.96,
+     "Medicaid": 1.13,
+     "Other": 1.36
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "Glucose",
+    "derived_inputs": [
+     "lab_glucose"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.54,
+    "missing_pct_by_race": {
+     "White": 1.5,
+     "Black": 1.29,
+     "Hispanic": 1.69,
+     "Asian": 1.44,
+     "Other": 1.46,
+     "Unknown": 1.95
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.52,
+     "Female": 1.57
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 1.26,
+     "Medicaid": 1.33,
+     "Other": 1.82
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "PaO2",
+    "derived_inputs": [
+     "lab_pao2"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.03,
+    "missing_pct_by_race": {
+     "White": 51.23,
+     "Black": 58.72,
+     "Hispanic": 52.45,
+     "Asian": 53.74,
+     "Other": 48.76,
+     "Unknown": 36.7
+    },
+    "missing_pct_by_sex": {
+     "Male": 46.75,
+     "Female": 54.25
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.36,
+     "Medicaid": 50.74,
+     "Other": 49.64
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "PaCO2",
+    "derived_inputs": [
+     "lab_paco2"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.03,
+    "missing_pct_by_race": {
+     "White": 51.23,
+     "Black": 58.78,
+     "Hispanic": 52.53,
+     "Asian": 53.74,
+     "Other": 48.76,
+     "Unknown": 36.7
+    },
+    "missing_pct_by_sex": {
+     "Male": 46.76,
+     "Female": 54.26
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.35,
+     "Medicaid": 50.82,
+     "Other": 49.65
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "pH (arterial)",
+    "derived_inputs": [
+     "lab_ph"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 48.96,
+    "missing_pct_by_race": {
+     "White": 50.24,
+     "Black": 57.52,
+     "Hispanic": 51.0,
+     "Asian": 52.78,
+     "Other": 47.01,
+     "Unknown": 35.6
+    },
+    "missing_pct_by_sex": {
+     "Male": 45.73,
+     "Female": 53.12
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 49.43,
+     "Medicaid": 49.49,
+     "Other": 48.48
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "ALT",
+    "derived_inputs": [
+     "lab_alt"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.58,
+    "missing_pct_by_race": {
+     "White": 53.26,
+     "Black": 43.96,
+     "Hispanic": 48.19,
+     "Asian": 47.8,
+     "Other": 49.34,
+     "Unknown": 43.08
+    },
+    "missing_pct_by_sex": {
+     "Male": 50.13,
+     "Female": 51.17
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.59,
+     "Medicaid": 40.06,
+     "Other": 52.1
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "AST",
+    "derived_inputs": [
+     "lab_ast"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.44,
+    "missing_pct_by_race": {
+     "White": 53.09,
+     "Black": 43.78,
+     "Hispanic": 47.95,
+     "Asian": 47.61,
+     "Other": 49.2,
+     "Unknown": 43.06
+    },
+    "missing_pct_by_sex": {
+     "Male": 49.98,
+     "Female": 51.02
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.41,
+     "Medicaid": 39.95,
+     "Other": 51.98
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "Bilirubin",
+    "derived_inputs": [
+     "lab_bilirubin"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.99,
+    "missing_pct_by_race": {
+     "White": 53.66,
+     "Black": 44.09,
+     "Hispanic": 48.92,
+     "Asian": 47.61,
+     "Other": 50.0,
+     "Unknown": 43.68
+    },
+    "missing_pct_by_sex": {
+     "Male": 50.53,
+     "Female": 51.59
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.84,
+     "Medicaid": 40.72,
+     "Other": 52.61
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "Albumin",
+    "derived_inputs": [
+     "lab_albumin"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 62.28,
+    "missing_pct_by_race": {
+     "White": 64.47,
+     "Black": 57.98,
+     "Hispanic": 58.63,
+     "Asian": 60.44,
+     "Other": 62.97,
+     "Unknown": 55.18
+    },
+    "missing_pct_by_sex": {
+     "Male": 62.25,
+     "Female": 62.31
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 62.82,
+     "Medicaid": 52.3,
+     "Other": 63.25
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "INR",
+    "derived_inputs": [
+     "lab_inr"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 9.91,
+    "missing_pct_by_race": {
+     "White": 10.07,
+     "Black": 15.06,
+     "Hispanic": 12.05,
+     "Asian": 9.96,
+     "Other": 8.75,
+     "Unknown": 5.29
+    },
+    "missing_pct_by_sex": {
+     "Male": 8.51,
+     "Female": 11.73
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 9.18,
+     "Medicaid": 11.5,
+     "Other": 10.31
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "PTT",
+    "derived_inputs": [
+     "lab_ptt"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 10.45,
+    "missing_pct_by_race": {
+     "White": 10.57,
+     "Black": 16.05,
+     "Hispanic": 12.37,
+     "Asian": 10.63,
+     "Other": 9.04,
+     "Unknown": 5.81
+    },
+    "missing_pct_by_sex": {
+     "Male": 9.02,
+     "Female": 12.3
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 9.78,
+     "Medicaid": 12.0,
+     "Other": 10.8
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "Urine output",
+    "derived_inputs": [
+     "urine_output_24h"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 2.71,
+    "missing_pct_by_race": {
+     "White": 2.47,
+     "Black": 5.3,
+     "Hispanic": 3.37,
+     "Asian": 2.87,
+     "Other": 2.55,
+     "Unknown": 1.95
+    },
+    "missing_pct_by_sex": {
+     "Male": 2.41,
+     "Female": 3.1
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 3.34,
+     "Medicaid": 2.49,
+     "Other": 2.2
+    },
+    "handling": "missing values passed to the learner, which routes them at each split"
+   },
+   {
+    "concept": "Troponin",
+    "derived_inputs": [],
+    "used_by_model": false,
+    "missing_pct_training": 77.99,
+    "missing_pct_by_race": {
+     "White": 78.84,
+     "Black": 74.71,
+     "Hispanic": 84.26,
+     "Asian": 81.03,
+     "Other": 79.52,
+     "Unknown": 73.07
+    },
+    "missing_pct_by_sex": {
+     "Male": 77.28,
+     "Female": 78.91
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 72.0,
+     "Medicaid": 85.78,
+     "Other": 82.01
+    },
+    "handling": "not a model input (audited only)"
+   }
+  ],
+  "missingness_leakage": {
+   "race_macro_auroc_95ci": [
+    0.5553,
+    0.5471,
+    0.5601
+   ],
+   "race_permutation_null_q95": 0.5061,
+   "race_beyond_context_delta_auroc_95ci": [
+    0.0,
+    -0.0009,
+    0.0016
+   ],
+   "insurance_macro_auroc_95ci": [
+    0.5722,
+    0.5668,
+    0.576
+   ]
+  },
+  "step4D_vs_model_without_access": {
+   "d_sens": {
+    "Asian": [
+     0.0109,
+     -0.0663,
+     0.087
+    ],
+    "Black": [
+     0.0062,
+     -0.0179,
+     0.0451
+    ],
+    "Hispanic": [
+     -0.0029,
+     -0.0897,
+     0.0897
+    ],
+    "White": [
+     0.0026,
+     -0.0163,
+     0.0204
+    ]
+   },
+   "dd_sens_vs_ref": {
+    "Asian": [
+     0.0083,
+     -0.0637,
+     0.0937
+    ],
+    "Black": [
+     0.0037,
+     -0.0363,
+     0.0529
+    ],
+    "Hispanic": [
+     -0.0055,
+     -0.1027,
+     0.0958
+    ]
+   },
+   "flips_per_1000": {
+    "Asian": [
+     35.426,
+     11.0987,
+     58.296
+    ],
+    "Black": [
+     33.8362,
+     18.6063,
+     46.0489
+    ],
+    "Hispanic": [
+     27.9026,
+     13.015,
+     44.9438
+    ],
+    "White": [
+     36.4043,
+     28.2896,
+     40.8746
+    ]
+   },
+   "dd_flips_per_1000_vs_ref": {
+    "Asian": [
+     -0.9783,
+     -28.9451,
+     23.0336
+    ],
+    "Black": [
+     -2.5681,
+     -15.3559,
+     8.5685
+    ],
+    "Hispanic": [
+     -8.5017,
+     -21.7858,
+     7.6082
+    ]
+   },
+   "d_auroc": {
+    "Asian": [
+     0.0006,
+     -0.0085,
+     0.0094
+    ],
+    "Black": [
+     0.0013,
+     -0.0043,
+     0.0065
+    ],
+    "Hispanic": [
+     -0.0047,
+     -0.0186,
+     0.0099
+    ],
+    "White": [
+     0.0021,
+     -0.0007,
+     0.0054
+    ]
+   }
+  },
+  "step4D_threshold_mode": "matched alert budget",
+  "performance_by_missingness_burden": [
+   {
+    "burden": "0-2",
+    "n": 1772,
+    "auroc": 0.8708,
+    "ece": 0.0241,
+    "sens": 0.9052,
+    "flag_rate": 0.4842
+   },
+   {
+    "burden": "3-5",
+    "n": 3631,
+    "auroc": 0.9037,
+    "ece": 0.0062,
+    "sens": 0.739,
+    "flag_rate": 0.1589
+   },
+   {
+    "burden": "6-9",
+    "n": 1927,
+    "auroc": 0.9149,
+    "ece": 0.0061,
+    "sens": 0.6429,
+    "flag_rate": 0.0924
+   },
+   {
+    "burden": "10+",
+    "n": 295,
+    "auroc": 0.9373,
+    "ece": 0.0247,
+    "sens": 0.7241,
+    "flag_rate": 0.1424
+   }
+  ],
+  "threshold": 0.1092,
+  "recommended_local_checks": [
+   "feature-mapping verification",
+   "MDLA Steps 1-3 on local data",
+   "Step 4L probe",
+   "subgroup performance at the local threshold",
+   "local calibration"
+  ]
+ },
+ "LR_indicators": {
+  "model": "LR (indicators)",
+  "intended_use": "In-hospital mortality risk 24 hours after ICU admission (adults)",
+  "training_data": {
+   "source": "MIMIC-IV v2.2",
+   "years": "2008-2019",
+   "n_training": 35578,
+   "sites": 1
+  },
+  "inputs": [
+   {
+    "concept": "Heart rate",
+    "derived_inputs": [
+     "hr_min",
+     "hr_max",
+     "hr_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.13,
+    "missing_pct_by_race": {
+     "White": 0.15,
+     "Black": 0.09,
+     "Hispanic": 0.32,
+     "Asian": 0.0,
+     "Other": 0.0,
+     "Unknown": 0.06
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.13,
+     "Female": 0.12
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.14,
+     "Medicaid": 0.12,
+     "Other": 0.11
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Systolic BP",
+    "derived_inputs": [
+     "sbp_min",
+     "sbp_max",
+     "sbp_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.39,
+    "missing_pct_by_race": {
+     "White": 0.38,
+     "Black": 0.4,
+     "Hispanic": 0.72,
+     "Asian": 0.1,
+     "Other": 0.29,
+     "Unknown": 0.45
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.38,
+     "Female": 0.4
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.41,
+     "Medicaid": 0.39,
+     "Other": 0.38
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Mean arterial pressure",
+    "derived_inputs": [
+     "map_min",
+     "map_max",
+     "map_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.17,
+    "missing_pct_by_race": {
+     "White": 0.2,
+     "Black": 0.09,
+     "Hispanic": 0.4,
+     "Asian": 0.1,
+     "Other": 0.0,
+     "Unknown": 0.09
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.16,
+     "Female": 0.19
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.18,
+     "Medicaid": 0.16,
+     "Other": 0.17
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Respiratory rate",
+    "derived_inputs": [
+     "rr_min",
+     "rr_max",
+     "rr_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.25,
+    "missing_pct_by_race": {
+     "White": 0.29,
+     "Black": 0.22,
+     "Hispanic": 0.4,
+     "Asian": 0.0,
+     "Other": 0.15,
+     "Unknown": 0.13
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.22,
+     "Female": 0.28
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.22,
+     "Medicaid": 0.23,
+     "Other": 0.28
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "SpO2",
+    "derived_inputs": [
+     "spo2_min",
+     "spo2_max",
+     "spo2_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.19,
+    "missing_pct_by_race": {
+     "White": 0.19,
+     "Black": 0.22,
+     "Hispanic": 0.4,
+     "Asian": 0.0,
+     "Other": 0.0,
+     "Unknown": 0.21
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.17,
+     "Female": 0.21
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.2,
+     "Medicaid": 0.31,
+     "Other": 0.16
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Temperature",
+    "derived_inputs": [
+     "temp_min",
+     "temp_max",
+     "temp_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 3.27,
+    "missing_pct_by_race": {
+     "White": 3.29,
+     "Black": 1.73,
+     "Hispanic": 2.81,
+     "Asian": 2.78,
+     "Other": 3.13,
+     "Unknown": 4.5
+    },
+    "missing_pct_by_sex": {
+     "Male": 3.75,
+     "Female": 2.64
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 3.47,
+     "Medicaid": 2.1,
+     "Other": 3.27
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "GCS",
+    "derived_inputs": [
+     "gcs_min",
+     "gcs_mean"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.46,
+    "missing_pct_by_race": {
+     "White": 0.44,
+     "Black": 0.4,
+     "Hispanic": 0.8,
+     "Asian": 0.67,
+     "Other": 0.29,
+     "Unknown": 0.54
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.47,
+     "Female": 0.45
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.5,
+     "Medicaid": 0.58,
+     "Other": 0.41
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Creatinine",
+    "derived_inputs": [
+     "lab_creatinine"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.82,
+    "missing_pct_by_race": {
+     "White": 0.83,
+     "Black": 0.89,
+     "Hispanic": 1.2,
+     "Asian": 1.05,
+     "Other": 0.66,
+     "Unknown": 0.6
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.73,
+     "Female": 0.94
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.65,
+     "Medicaid": 0.74,
+     "Other": 0.98
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Urea nitrogen",
+    "derived_inputs": [
+     "lab_bun"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.83,
+    "missing_pct_by_race": {
+     "White": 0.84,
+     "Black": 0.86,
+     "Hispanic": 1.2,
+     "Asian": 1.05,
+     "Other": 0.66,
+     "Unknown": 0.62
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.71,
+     "Female": 0.97
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.64,
+     "Medicaid": 0.86,
+     "Other": 0.98
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Lactate",
+    "derived_inputs": [
+     "lab_lactate"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 30.93,
+    "missing_pct_by_race": {
+     "White": 32.17,
+     "Black": 32.66,
+     "Hispanic": 31.65,
+     "Asian": 31.03,
+     "Other": 28.43,
+     "Unknown": 23.89
+    },
+    "missing_pct_by_sex": {
+     "Male": 28.12,
+     "Female": 34.54
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 30.2,
+     "Medicaid": 29.27,
+     "Other": 31.8
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Haemoglobin",
+    "derived_inputs": [
+     "lab_hemoglobin"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.94,
+    "missing_pct_by_race": {
+     "White": 0.94,
+     "Black": 1.17,
+     "Hispanic": 1.2,
+     "Asian": 1.92,
+     "Other": 0.87,
+     "Unknown": 0.56
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.83,
+     "Female": 1.09
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.73,
+     "Medicaid": 0.94,
+     "Other": 1.13
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Haematocrit",
+    "derived_inputs": [
+     "lab_hematocrit"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.87,
+    "missing_pct_by_race": {
+     "White": 0.87,
+     "Black": 1.08,
+     "Hispanic": 1.12,
+     "Asian": 1.63,
+     "Other": 0.87,
+     "Unknown": 0.47
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.77,
+     "Female": 0.99
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.66,
+     "Medicaid": 0.82,
+     "Other": 1.05
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Platelets",
+    "derived_inputs": [
+     "lab_platelets"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.93,
+    "missing_pct_by_race": {
+     "White": 0.92,
+     "Black": 1.17,
+     "Hispanic": 1.2,
+     "Asian": 1.63,
+     "Other": 0.87,
+     "Unknown": 0.58
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.81,
+     "Female": 1.07
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.74,
+     "Medicaid": 0.86,
+     "Other": 1.1
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "White cell count",
+    "derived_inputs": [
+     "lab_wbc"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 0.95,
+    "missing_pct_by_race": {
+     "White": 0.95,
+     "Black": 1.23,
+     "Hispanic": 1.2,
+     "Asian": 1.72,
+     "Other": 0.8,
+     "Unknown": 0.56
+    },
+    "missing_pct_by_sex": {
+     "Male": 0.83,
+     "Female": 1.11
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.75,
+     "Medicaid": 0.9,
+     "Other": 1.13
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Sodium",
+    "derived_inputs": [
+     "lab_sodium"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.18,
+    "missing_pct_by_race": {
+     "White": 1.12,
+     "Black": 1.11,
+     "Hispanic": 1.37,
+     "Asian": 1.34,
+     "Other": 1.46,
+     "Unknown": 1.39
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.1,
+     "Female": 1.28
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.98,
+     "Medicaid": 1.13,
+     "Other": 1.36
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Potassium",
+    "derived_inputs": [
+     "lab_potassium"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.25,
+    "missing_pct_by_race": {
+     "White": 1.19,
+     "Black": 1.11,
+     "Hispanic": 1.45,
+     "Asian": 1.34,
+     "Other": 1.46,
+     "Unknown": 1.48
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.17,
+     "Female": 1.34
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 1.02,
+     "Medicaid": 1.09,
+     "Other": 1.46
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Bicarbonate",
+    "derived_inputs": [
+     "lab_bicarbonate"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.19,
+    "missing_pct_by_race": {
+     "White": 1.1,
+     "Black": 1.17,
+     "Hispanic": 1.37,
+     "Asian": 1.44,
+     "Other": 1.53,
+     "Unknown": 1.5
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.1,
+     "Female": 1.31
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.98,
+     "Medicaid": 1.21,
+     "Other": 1.38
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Chloride",
+    "derived_inputs": [
+     "lab_chloride"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.17,
+    "missing_pct_by_race": {
+     "White": 1.1,
+     "Black": 1.14,
+     "Hispanic": 1.37,
+     "Asian": 1.44,
+     "Other": 1.46,
+     "Unknown": 1.39
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.07,
+     "Female": 1.3
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 0.96,
+     "Medicaid": 1.13,
+     "Other": 1.36
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Glucose",
+    "derived_inputs": [
+     "lab_glucose"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 1.54,
+    "missing_pct_by_race": {
+     "White": 1.5,
+     "Black": 1.29,
+     "Hispanic": 1.69,
+     "Asian": 1.44,
+     "Other": 1.46,
+     "Unknown": 1.95
+    },
+    "missing_pct_by_sex": {
+     "Male": 1.52,
+     "Female": 1.57
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 1.26,
+     "Medicaid": 1.33,
+     "Other": 1.82
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "PaO2",
+    "derived_inputs": [
+     "lab_pao2"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.03,
+    "missing_pct_by_race": {
+     "White": 51.23,
+     "Black": 58.72,
+     "Hispanic": 52.45,
+     "Asian": 53.74,
+     "Other": 48.76,
+     "Unknown": 36.7
+    },
+    "missing_pct_by_sex": {
+     "Male": 46.75,
+     "Female": 54.25
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.36,
+     "Medicaid": 50.74,
+     "Other": 49.64
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "PaCO2",
+    "derived_inputs": [
+     "lab_paco2"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.03,
+    "missing_pct_by_race": {
+     "White": 51.23,
+     "Black": 58.78,
+     "Hispanic": 52.53,
+     "Asian": 53.74,
+     "Other": 48.76,
+     "Unknown": 36.7
+    },
+    "missing_pct_by_sex": {
+     "Male": 46.76,
+     "Female": 54.26
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.35,
+     "Medicaid": 50.82,
+     "Other": 49.65
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "pH (arterial)",
+    "derived_inputs": [
+     "lab_ph"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 48.96,
+    "missing_pct_by_race": {
+     "White": 50.24,
+     "Black": 57.52,
+     "Hispanic": 51.0,
+     "Asian": 52.78,
+     "Other": 47.01,
+     "Unknown": 35.6
+    },
+    "missing_pct_by_sex": {
+     "Male": 45.73,
+     "Female": 53.12
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 49.43,
+     "Medicaid": 49.49,
+     "Other": 48.48
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "ALT",
+    "derived_inputs": [
+     "lab_alt"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.58,
+    "missing_pct_by_race": {
+     "White": 53.26,
+     "Black": 43.96,
+     "Hispanic": 48.19,
+     "Asian": 47.8,
+     "Other": 49.34,
+     "Unknown": 43.08
+    },
+    "missing_pct_by_sex": {
+     "Male": 50.13,
+     "Female": 51.17
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.59,
+     "Medicaid": 40.06,
+     "Other": 52.1
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "AST",
+    "derived_inputs": [
+     "lab_ast"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.44,
+    "missing_pct_by_race": {
+     "White": 53.09,
+     "Black": 43.78,
+     "Hispanic": 47.95,
+     "Asian": 47.61,
+     "Other": 49.2,
+     "Unknown": 43.06
+    },
+    "missing_pct_by_sex": {
+     "Male": 49.98,
+     "Female": 51.02
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.41,
+     "Medicaid": 39.95,
+     "Other": 51.98
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Bilirubin",
+    "derived_inputs": [
+     "lab_bilirubin"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 50.99,
+    "missing_pct_by_race": {
+     "White": 53.66,
+     "Black": 44.09,
+     "Hispanic": 48.92,
+     "Asian": 47.61,
+     "Other": 50.0,
+     "Unknown": 43.68
+    },
+    "missing_pct_by_sex": {
+     "Male": 50.53,
+     "Female": 51.59
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 50.84,
+     "Medicaid": 40.72,
+     "Other": 52.61
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Albumin",
+    "derived_inputs": [
+     "lab_albumin"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 62.28,
+    "missing_pct_by_race": {
+     "White": 64.47,
+     "Black": 57.98,
+     "Hispanic": 58.63,
+     "Asian": 60.44,
+     "Other": 62.97,
+     "Unknown": 55.18
+    },
+    "missing_pct_by_sex": {
+     "Male": 62.25,
+     "Female": 62.31
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 62.82,
+     "Medicaid": 52.3,
+     "Other": 63.25
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "INR",
+    "derived_inputs": [
+     "lab_inr"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 9.91,
+    "missing_pct_by_race": {
+     "White": 10.07,
+     "Black": 15.06,
+     "Hispanic": 12.05,
+     "Asian": 9.96,
+     "Other": 8.75,
+     "Unknown": 5.29
+    },
+    "missing_pct_by_sex": {
+     "Male": 8.51,
+     "Female": 11.73
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 9.18,
+     "Medicaid": 11.5,
+     "Other": 10.31
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "PTT",
+    "derived_inputs": [
+     "lab_ptt"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 10.45,
+    "missing_pct_by_race": {
+     "White": 10.57,
+     "Black": 16.05,
+     "Hispanic": 12.37,
+     "Asian": 10.63,
+     "Other": 9.04,
+     "Unknown": 5.81
+    },
+    "missing_pct_by_sex": {
+     "Male": 9.02,
+     "Female": 12.3
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 9.78,
+     "Medicaid": 12.0,
+     "Other": 10.8
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Urine output",
+    "derived_inputs": [
+     "urine_output_24h"
+    ],
+    "used_by_model": true,
+    "missing_pct_training": 2.71,
+    "missing_pct_by_race": {
+     "White": 2.47,
+     "Black": 5.3,
+     "Hispanic": 3.37,
+     "Asian": 2.87,
+     "Other": 2.55,
+     "Unknown": 1.95
+    },
+    "missing_pct_by_sex": {
+     "Male": 2.41,
+     "Female": 3.1
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 3.34,
+     "Medicaid": 2.49,
+     "Other": 2.2
+    },
+    "handling": "training-median imputation plus one absence indicator per measurement concept"
+   },
+   {
+    "concept": "Troponin",
+    "derived_inputs": [],
+    "used_by_model": false,
+    "missing_pct_training": 77.99,
+    "missing_pct_by_race": {
+     "White": 78.84,
+     "Black": 74.71,
+     "Hispanic": 84.26,
+     "Asian": 81.03,
+     "Other": 79.52,
+     "Unknown": 73.07
+    },
+    "missing_pct_by_sex": {
+     "Male": 77.28,
+     "Female": 78.91
+    },
+    "missing_pct_by_insurance": {
+     "Medicare": 72.0,
+     "Medicaid": 85.78,
+     "Other": 82.01
+    },
+    "handling": "not a model input (audited only)"
+   }
+  ],
+  "missingness_leakage": {
+   "race_macro_auroc_95ci": [
+    0.5553,
+    0.5471,
+    0.5601
+   ],
+   "race_permutation_null_q95": 0.5061,
+   "race_beyond_context_delta_auroc_95ci": [
+    0.0,
+    -0.0009,
+    0.0016
+   ],
+   "insurance_macro_auroc_95ci": [
+    0.5722,
+    0.5668,
+    0.576
+   ]
+  },
+  "step4D_vs_model_without_access": {
+   "d_sens": {
+    "Asian": [
+     0.0326,
+     0.0,
+     0.0891
+    ],
+    "Black": [
+     0.0089,
+     -0.0357,
+     0.0638
+    ],
+    "Hispanic": [
+     0.0059,
+     -0.0588,
+     0.0897
+    ],
+    "White": [
+     0.0087,
+     -0.0034,
+     0.0183
+    ]
+   },
+   "dd_sens_vs_ref": {
+    "Asian": [
+     0.0239,
+     -0.015,
+     0.082
+    ],
+    "Black": [
+     0.0002,
+     -0.0391,
+     0.0646
+    ],
+    "Hispanic": [
+     -0.0028,
+     -0.0708,
+     0.0826
+    ]
+   },
+   "flips_per_1000": {
+    "Asian": [
+     36.5471,
+     15.3587,
+     53.8117
+    ],
+    "Black": [
+     36.4943,
+     22.8448,
+     48.9224
+    ],
+    "Hispanic": [
+     24.7191,
+     13.015,
+     33.7079
+    ],
+    "White": [
+     40.1458,
+     33.863,
+     48.1487
+    ]
+   },
+   "dd_flips_per_1000_vs_ref": {
+    "Asian": [
+     -3.5987,
+     -23.6743,
+     12.9085
+    ],
+    "Black": [
+     -3.6515,
+     -16.0597,
+     8.0526
+    ],
+    "Hispanic": [
+     -15.4267,
+     -25.4826,
+     -6.9384
+    ]
+   },
+   "d_auroc": {
+    "Asian": [
+     0.0052,
+     -0.005,
+     0.0172
+    ],
+    "Black": [
+     0.0014,
+     -0.0052,
+     0.0094
+    ],
+    "Hispanic": [
+     -0.0012,
+     -0.014,
+     0.0114
+    ],
+    "White": [
+     0.0049,
+     0.0008,
+     0.0096
+    ]
+   }
+  },
+  "step4D_threshold_mode": "matched alert budget",
+  "performance_by_missingness_burden": [
+   {
+    "burden": "0-2",
+    "n": 1772,
+    "auroc": 0.845,
+    "ece": 0.0359,
+    "sens": 0.9277,
+    "flag_rate": 0.57
+   },
+   {
+    "burden": "3-5",
+    "n": 3631,
+    "auroc": 0.8746,
+    "ece": 0.0086,
+    "sens": 0.747,
+    "flag_rate": 0.2071
+   },
+   {
+    "burden": "6-9",
+    "n": 1927,
+    "auroc": 0.8926,
+    "ece": 0.0081,
+    "sens": 0.6224,
+    "flag_rate": 0.1157
+   },
+   {
+    "burden": "10+",
+    "n": 295,
+    "auroc": 0.9138,
+    "ece": 0.0236,
+    "sens": 0.7586,
+    "flag_rate": 0.1831
+   }
+  ],
+  "threshold": 0.0898,
+  "recommended_local_checks": [
+   "feature-mapping verification",
+   "MDLA Steps 1-3 on local data",
+   "Step 4L probe",
+   "subgroup performance at the local threshold",
+   "local calibration"
+  ]
+ }
+}

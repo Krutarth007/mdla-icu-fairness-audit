@@ -1,0 +1,5 @@
+mechanism,access,margin,highest_leakage_negligible,lowest_leakage_mean_beyond_margin,lowest_leakage_important,max_leakage_simulated
+random,indicators,0.05,0.789703274540204,,,0.8803738301417798
+random,native,0.05,0.620562336287517,,,0.8803738301417798
+less_sick,indicators,0.05,0.8464405234462676,,,0.8464405234462676
+less_sick,native,0.05,0.6746895290999539,,,0.8464405234462676

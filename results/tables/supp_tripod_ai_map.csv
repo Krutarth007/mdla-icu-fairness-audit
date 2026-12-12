@@ -1,0 +1,17 @@
+TRIPOD+AI item,How addressed,Where
+Title/abstract,Development and validation of a prediction model; pre-deployment audit,Sections 6-16
+"Data sources (6a, 6b)","MIMIC-IV v2.2 (2008-2019), eICU-CRD v2.0 (2014-2015)","Sections 4-5, core_table1_cohorts"
+"Participants (7a, 7b)","Eligibility, first ICU stay of first admission, 4 h minimum, outcome recorded",figS1_cohort_flow
+Data preparation (8),"Concept definitions, windows, range filters, harmonised mapping","Sections 4-5, supp_mapping_missingness_comparison"
+Outcome (9),In-hospital mortality,"Section 4.1, 5.1"
+Predictors (10),"43 inputs; no race, ethnicity or insurance; comorbidity used for adjustment only",Section 4
+Sample size (11),All eligible stays; event counts per group reported,"core_table1_cohorts, subgroup tables"
+Missing data (12),Concept-level absence audited; three handling strategies compared,"Sections 7-13, S6"
+Analytical methods (13),"Learners, tuning, thresholds, recalibration, bootstrap, permutation, repeated splits","Sections 8-13, S4"
+Class imbalance (13),No weighting in primary models; sensitivity analysis,supp_S9_class_weighting
+Fairness (14),"Subgroup performance, Step 1-4 audit, governance margins",Sections 7-16
+Model output (15),Probability; Youden threshold; alternatives,supp_S7_threshold_choice_subgroups
+Training vs evaluation (16),"Internal test, repeated splits, temporal, external (eICU-CRD)","Sections 10-11, S2, S3"
+Performance measures (17),"AUROC, AUPRC, Brier, ECE, ICI, CITL, slope, O:E, NNE, net benefit",core_performance_internal_all_models
+Model updating (18),Local recalibration strategies by sample size,Section S4
+Code availability (25),This notebook and the mdla_audit package,mdla_audit_pkg

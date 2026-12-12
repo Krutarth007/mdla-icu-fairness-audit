@@ -1,0 +1,19 @@
+Characteristic,MIMIC-IV (development),MIMIC-IV train,MIMIC-IV val,MIMIC-IV test,eICU-CRD
+"ICU stays, n","50,827","35,578","7,624","7,625","135,788"
+"Age, mean (SD), y",64.5 (17.3),64.4 (17.3),64.5 (17.3),64.4 (17.3),63.2 (17.2)
+"Female, %",44.2,43.7,44.9,45.6,45.9
+"Race: White, %",67.5,67.5,67.5,67.5,77.3
+"Race: Black, %",9.1,9.1,9.1,9.1,10.6
+"Race: Hispanic, %",3.5,3.5,3.5,3.5,3.8
+"Race: Asian, %",2.9,2.9,2.9,2.9,1.7
+"Race: Other, %",3.9,3.9,3.9,3.9,0.7
+"Race: Unknown, %",13.1,13.1,13.1,13.1,6.0
+"Insurance: Medicare, %",42.8,42.9,43.1,42.4,
+"Insurance: Medicaid, %",7.1,7.2,7.1,6.8,
+"Insurance: Other, %",50.0,49.9,49.8,50.8,
+"Invasive ventilation in first 24 h, %",38.1,38.3,38.0,37.7,26.1
+"Vasopressor in first 24 h, %",28.9,28.9,28.9,28.7,11.7
+"Arterial line (invasive BP charted), %",40.2,40.0,40.4,40.5,25.7
+"Elixhauser van Walraven score, median (IQR)",10 (3 to 17),10 (3 to 17),10 (3 to 17),9 (3 to 17),
+"Absent measurement concepts (of 29), median (IQR)",4 (3 to 6),4 (3 to 6),4 (3 to 6),4 (3 to 7),6 (4 to 9)
+"In-hospital deaths, n (%)","5,189 (10.2)","3,633 (10.2)",779 (10.2),777 (10.2),"12,155 (9.0)"

@@ -1,0 +1,301 @@
+celllabel,included,rows
+Urine,True,573707
+URINE CATHETER,True,76191
+Urinary Catheter Output: Indwelling/Continuous Ure,True,54199
+Indwelling Catheter Output,True,28464
+Stool,False,24156
+Gastric (NG),False,9598
+Chest Tube A Amount,False,5728
+Chest Tube,False,3845
+Output Amt-Chest Tube,False,3725
+Voided Amount,True,3655
+ChestTube Total,False,3074
+Blood Loss,False,3046
+Urine Count,True,2725
+Foley cath,True,2379
+Chest Tube Output: Mediastinal R Anterior,False,2282
+CHEST TUBE MEDIASTINAL,False,2103
+Stool Occurrence,False,2088
+Output Amt-Chest Tube A,False,2057
+Emesis,False,2021
+Chest Tube Output: Mediastinal Anterior,False,1660
+Chest Tube Output: Mediastinal L Anterior,False,1632
+CHEST TUBE PLEURAL,False,1599
+Drain 1 Output mL,False,1532
+"Surgical Drain, Tube Output: Bulb-closed system Ab",False,1324
+Output (mL)-Urethral Catheter Latex 14 Fr.,True,1282
+Chest Tube Mediastinal,False,1134
+Output (mL)-Urethral Catheter,True,1111
+Output Amt-Blake Drain A,False,1109
+Chest Tube Pleural,False,1014
+Output (mL)-Urethral Catheter Non-latex 16 Fr.,True,1000
+Output Amt-Blake Drain,False,998
+Output Y (ml)-Chest Tube Y - a #1 Mid b #2 Mid,False,948
+Foley,True,925
+Chest Tube Output: Pleural R Lateral,False,911
+Output Amt-Jackson Pratt Drain,False,866
+Chest Tube Output: Pleural L Anterior,False,859
+Output (mL)-Urethral Catheter Latex;Temperature probe 14 Fr.,True,819
+Actual Patient Fluid Removal,False,815
+Output (mL)-Urethral Catheter Latex 16 Fr.,True,745
+Other,False,714
+Chest Tube Output: Pleural L Lateral,False,690
+Output (mL)-Urethral Catheter 16 Fr.,True,686
+TOTAL OUT,False,660
+Chest Tube B Amount,False,653
+Output Y (ml)-Chest Tube Y - a #1 Right b #2 Mid c #3 Left,False,638
+Output Y (ml)-Chest Tube Y - a #1 Right b #2 Left,False,632
+Output Amt-Blake Drain B,False,622
+Output Amt-Jackson Pratt Drain B,False,602
+JP,False,600
+Output (mL)-Urethral Catheter Temperature probe 16 Fr.,True,594
+Output Y (ml)-Chest Tube Y - a #1 Mid b #2 Left,False,582
+Output (mL)-Urethral Catheter Latex;Straight-tip 14 Fr.,True,564
+SN Urine Output(ml),True,545
+NG Tube,False,531
+"Chest Tube Output: Mediastinal Anterior, Medial",False,521
+Output (mL)-Urethral Catheter Temperature probe 14 Fr.,True,506
+Urinary Catheter Output: Straight/Intermittent Ure,True,504
+Output Amt-Jackson Pratt Drain A,False,501
+Output Y (ml)-Chest Tube Y - a #1 Right Mid b #2 Left Mid,False,492
+Emesis Count,False,486
+Chest Tube C Amount,False,468
+OthrOutputTotal,False,461
+Drain 2 Output mL,False,453
+Bulb #1,False,453
+"Chest Tube Output: Mediastinal R Anterior, Medial",False,435
+Urine Occurrence,True,413
+Ventric #1,False,394
+Estimated Blood Loss,False,390
+Chest Tube Output: Mediastinal,False,366
+Output Amt-Chest Tube B,False,359
+Chest Tube Output: Pleural R Anterior,False,359
+Output Amt-Hemovac Drain,False,354
+Chest Tube #1:,False,343
+Urinary Catheter Output: Indwelling/Continuous Ext,True,341
+Urinary Catheter Output: Indwelling/Continuous Sup,True,341
+Output (mL)-Urethral Catheter Non-latex 14 Fr.,True,340
+Output Amt-Chest Tube C,False,338
+24 HR TOTAL OUTPUT  0700-0659,False,335
+Chest tube #1,False,334
+Number of Bowel Movements Output,False,328
+Gastric Tube Output: Orogastric Oral,False,327
+Output (mL)-Urethral Catheter Straight-tip 16 Fr.,True,321
+Output Amt-Blake Drain C,False,317
+Output (mL)-External Urinary Catheter,True,309
+Output Amt-Urinary Catheter,True,307
+Urinary Catheter Output: Urethral,True,306
+Total Out,False,301
+chest tube,False,298
+Output (mL)-Urethral Catheter Non-latex;Temperature probe 16 Fr.,True,298
+Output (mL)-Urethral Catheter Latex,True,297
+Output (mL)-Urethral Catheter Straight-tip,True,289
+Liquid Stool,False,285
+Output (mL)-Urethral Catheter 14 Fr.,True,284
+foley,True,283
+JP Drain Total,False,282
+Urine Output-Foley,True,280
+Output (mL)-Urethral Catheter Temperature probe,True,279
+Output (mL)-Urethral Catheter Non-latex,True,271
+Chest Tube Output: Pleural L,False,271
+Emesis Output,False,271
+Chest Tube Output: Pleural R,False,270
+Mixed Urine/Stool Volume,False,268
+Chest Tube Output: Mediastinal L,False,268
+Chest Tube Output: Mediastinal R Medial,False,263
+"Surgical Drain, Tube Output: Bulb-closed system Ne",False,263
+"Urine, void:",True,258
+Output Y (ml)-Chest Tube Y - a #1 Right Lateral b #2 Left Lateral,False,257
+CONDOM CATHETER OUTPUT,True,257
+Output Y (ml)-Chest Tube Y - a #1 Mid b #2 Left Lateral,False,256
+Chest Tube Output: Mediastinal Medial,False,254
+Chest Tube Mediastinal ,False,253
+Output (ml)-Chest Tube #1 Pleural Right Lower;Anterior,False,249
+Chest Tube Output: Mediastinal R,False,248
+8 Hr Total Fluid Removed ,False,243
+Output Y (ml)-Chest Tube Y - a #1 Right b #2 Mid,False,243
+GI Tube 1 Drainage Amount,False,237
+Chest Tube Output: Mediastinal L Medial,False,236
+SN Total Blood Product Volume(ml),False,232
+CT,False,230
+"Gastric Tube Output: Nasogastric Nostril, R",False,228
+JP #1,False,226
+Output (ml)-Chest Tube #1 Right,False,225
+CHEST TUBE: MEDIASTINAL,False,219
+Output (mL)-Urethral Catheter Latex;Straight-tip;Temperature probe 14 Fr.,True,217
+Output Y (ml)-Chest Tube Y - a #1 Right Lateral b #2 Mid c #3 Left Lateral,False,214
+Output Y (ml)-Chest Tube Y - a #1 Right Lateral b #4 Left Lateral,False,212
+Output Y (ml)-Chest Tube Y - a #1 Mid b #1 Mid,False,203
+Output (mL)-Urethral Catheter Straight-tip 14 Fr.,True,202
+Output (ml)-Chest Tube #1 Pleural Left Anterior;Lower,False,202
+Output (ml)-Chest Tube #1 Pleural Left Lower;Anterior,False,201
+JP drain,False,200
+Chest Tube Pleural ,False,200
+Ileostomy,False,196
+Hemofiltration,False,195
+Output Amt-Jackson Pratt Drain C,False,195
+Output (ml)-Chest Tube #1 Mediastinal,False,193
+"CRRT Actual Pt Fluid Removed (""C"")",False,190
+Chest Tube #1,False,187
+variance,False,187
+"Chest Tube Output: Pleural L Anterior, Lateral",False,185
+Output (mL)-External Urethral Device Condom catheter,True,181
+Ventriculostomy,False,181
+"Surgical Drain, Tube Output: Bulb-closed system Ch",False,178
+Output Amt-Hemovac Drain A,False,177
+Variance,False,172
+Output Y (ml)-Chest Tube Y - a #1 Right b #1 Left,False,172
+Output Amt-Pleural Drain,False,172
+Drainage Output Amount1,False,168
+"Chest Tube Output: Mediastinal Anterior, Lower",False,166
+Output (ml)-Chest Tube #1 Mid,False,166
+Output Y (ml)-Chest Tube Y - a #1 Left b #2 Right,False,165
+Urinary Catheter Output: Indwelling/Continuous Per,True,164
+"Surgical Drain, Tube Output: Bulb-closed system He",False,164
+Other Output,False,162
+Output (mL)-Urethral Catheter Latex;Straight-tip 16 Fr.,True,161
+Output Y (ml)-Chest Tube Y - a #1 Right Mid b #1 Left Mid,False,159
+"Surgical Drain, Tube Output: Drainage bag-closed s",False,158
+Output (ml)-Chest Tube #1 Pleural Right Anterior;Lower,False,157
+"Gastric Tube Output: Nasogastric Nostril, L",False,156
+Output Y (ml)-Chest Tube Y - a #3 Mid b #4 Mid,False,155
+Drains Neuro24H,False,154
+Colostomy,False,153
+JP #2,False,152
+"Surgical Drain, Tube Output: Vacuum-closed system ",False,148
+Hemovac #1,False,148
+Urine Output (mL)-Urethral Catheter,True,147
+Ventric,False,146
+Output (ml)-Chest Tube #1 Pleural Right Lateral,False,145
+"Chest Tube Output: Pleural R Anterior, Lateral",False,142
+Output (mL)-Urinary Catheter Indwelling,True,142
+JP Drain,False,140
+EVD Output (ml)-ICP/External Ventricular Drain (EVD) Right Ventriculostomy,False,139
+Output Y (ml)-Chest Tube Y - a #1 Right Anterior b #2 Left Anterior,False,137
+CHEST TUBE: PLEURAL,False,137
+emesis,False,136
+Output Y (ml)-Chest Tube Y - a #2 Right Mid b #2 Left Mid,False,136
+NG tube,False,135
+Output Y (ml)-Chest Tube Y - a #1 Mid b #2 Right,False,134
+"Chest Tube Output: Mediastinal L Anterior, Medial",False,133
+24 HR TOTAL OUTPUT  0700-0659	Yes,False,131
+Output (mL)-Urethral Catheter Double-lumen 16 Fr.,True,130
+"Output (mL)-Urethral Catheter M. Tice, RN Latex;Temperature probe 16 Fr.",True,130
+Output Y (ml)-Chest Tube Y - a #1 Right Lateral b #2 Mid,False,129
+Urine Output (mL)-Urethral Catheter  ,True,129
+Output Y (ml)-Chest Tube Y - a #1 Mid b #1 Left Lateral,False,129
+Condom Catheter,True,127
+Urinary Catheter Output: Coude Urethral,True,125
+Straight Cath,False,123
+Output Amt-Urinary Catheter ,True,122
+Output (mL)-Straight Catheter,True,118
+Urostomy,True,117
+Bulb #2,False,117
+Output Y (ml)-Chest Tube Y - a #1 Anterior b #2 Left,False,116
+"Surgical Drain, Tube Output: Bulb-closed system Gr",False,113
+Chest tube #2,False,113
+Urinary Catheter Output: Urethral 16 Fr.,True,109
+Output Amt-Blake Drain D,False,108
+SN Blood Loss(ml),False,108
+MED CT X2,False,106
+JP C,False,106
+Output (ml)-Chest Tube #1 Right Lateral,False,106
+EVD,False,104
+OGT,False,104
+Incontinence,False,104
+chest tube meds,False,102
+Output (ml)-Chest Tube #1 Mediastinal Mid,False,102
+Output (mL)-Y Chest Tube 1 and 2 1 Right 36 fr 2 Mid Pleural collection system,False,100
+Output (ml)-Chest Tube #1 Left,False,100
+"Output (mL)-Urethral Catheter Maria Pelance, RN Latex;Straight-tip;Temperature probe;Triple-lumen 16 Fr.",True,98
+"Chest Tube Output: Pleural R Lateral, Upper",False,98
+Output (mL)-Y Chest Tube 1 and 2 1 Mid 32 fr 2 Left Pleural collection system,False,98
+Output Y (ml)-Chest Tube Y - a #1 Right Mid b #2 Left Lateral,False,98
+"Output (mL)-Urethral Catheter A. Hegarty, RN Latex;Temperature probe 16 Fr.",True,97
+Chest Tube #2,False,97
+NEPHROSTOMY OUTPUT,True,96
+Chest Tube Output: Pleural L Medial,False,96
+Output Variance,False,96
+Urine Output-foley,True,95
+OR EBL,False,95
+Output Y (ml)-Chest Tube Y - a #1 Left Mid b #1 Right Mid,False,95
+SN Wound Drainage Volume(ml),False,94
+Output (mL)-NG/OG Tube Orogastric Center mouth,False,94
+"Surgical Drain, Tube Output: Bulb-closed system Ba",False,93
+Urinary Catheter Output: Coude Urethral 16 Fr.,True,93
+Urinary Catheter Output: Coude Urethral 14 Fr.,True,92
+Tube Feeding Residual Discarded (mL),False,92
+Output Y (ml)-Chest Tube Y - a #1 Right Lateral b #1 Left Lateral,False,91
+URETERAL STENT,False,90
+Nephrostomy Left Output,True,90
+Output (mL)-Y Chest Tube 1 and 2 1 Right 28 fr 2 Left Pleural collection system,False,89
+Output (mL)-Urethral Catheter K. Hardy RNFA Temperature probe 16 Fr.,True,89
+generic,False,89
+JP B,False,88
+Nephrostomy #1,True,88
+Output (mL)-Urethral Catheter Latex;Straight-tip;Temperature probe;Triple-lumen 14 Fr.,True,88
+JP A,False,87
+Generic,False,87
+Output (ml)-Chest Tube #1 Left Lateral,False,87
+Urine Output (mL)-Urethral Catheter ,True,87
+Output Y (ml)-Chest Tube Y - a #2 Mid b #3 Mid,False,87
+chest tubes meds,False,86
+Output (ml)-Chest Tube #2 Left,False,84
+Output (mL)-Urethral Catheter Latex;Temperature probe 16 Fr.,True,83
+Output (ml)-Chest Tube #1 Pleural Left Lateral,False,82
+Output (mL)-Urethral Catheter Temperature probe;Latex 16 Fr.,True,82
+Output Y (ml)-Chest Tube Y - a #1 Left Lower b #1 Mid,False,81
+Output (mL)-NG/OG Tube Nasogastric Right nostril,False,81
+CHEST TUBE,False,80
+EBL,False,80
+External Ventricular Drain (EVD) Output (ml)-ICP/External Ventricular Drain (EVD) Right Ventriculostomy,False,78
+Output (mL)-Y Chest Tube 1 and 2 1 Mid 24 fr 2 Left Pleural collection system,False,77
+"Chest Tube Output: Mediastinal L Anterior, Lateral",False,74
+"Chest Tube Output: Mediastinal R Anterior, Lateral",False,74
+Chest Tube Output: Mediastinal R Lateral,False,74
+Wound 1 Neg Pressure Vac Drainage Amount,False,74
+Output Y (ml)-Chest Tube Y - a #1 Right b #2 Mid Left,False,73
+Urinary Catheter Output: Indwelling/Continuous Nep,True,72
+Output (mL)-[REMOVED] Straight Catheter,True,72
+"Chest Tube Output: Mediastinal Anterior, Medial, L",False,71
+Drain 3 Output mL,False,70
+Ileal Conduit,True,70
+Lumbar Drain,False,69
+Gastric Tube Output: Orogastric Oral 16,False,69
+"Output (mL)-Urethral Catheter Diana Acuna, RN Latex;Straight-tip;Temperature probe 14 Fr.",True,69
+Output (mL)-Urethral Catheter Double-lumen,True,69
+JP 1,False,68
+Total out,False,68
+Output (mL)-Y Chest Tube 1 and 2 1 Right 24 fr 2 Left Pleural collection system,False,67
+Chest tube,False,66
+Chest Tube Drainage Total,False,65
+jp,False,65
+Left Pleural CT,False,64
+"Output (mL)-Urethral Catheter Kristi Lawless, RN Latex;Straight-tip 14 Fr.",True,64
+JP 2,False,64
+"Output (mL)-Urethral Catheter Vina Sananikone, RN Latex 16 Fr.",True,63
+incontinence,False,63
+ct,False,63
+Output (ml)-Nephrostomy Right,True,62
+Output Y (ml)-Chest Tube Y - a #1 Anterior;Mid b #2 Anterior;Mid,False,62
+Output (ml)-Chest Tube #1 Pleural Right,False,61
+OtherDrainTotal,False,61
+Urinary Catheter Output: Condom External,True,61
+Lumbar drain,False,61
+FOLEY,True,60
+Chest Tube D Amount,False,60
+Output Y (ml)-Chest Tube Y - a #1 Mid b #2 Left Anterior,False,60
+Output Y (ml)-Chest Tube Y - a #1 Mid b #1 Left,False,60
+Output Y (ml)-Chest Tube Y - a #1 Left b #2 Mid c #3 Right,False,60
+NGT,False,59
+Chest Tube Output: Pleural Anterior,False,59
+Output (ml)-Chest Tube #1,False,58
+G Tube,False,58
+Output (ml)-Nephrostomy Left,True,58
+Output Y (ml)-Chest Tube Y - a #2 Right Anterior b #3 Left Anterior,False,58
+"Chest Tube Output: R anterior, Mediastinal",False,57
+Output (mL)-Closed/Suction Drain Mediastinal Other (Comment) 19 Fr.,False,57
+JP#2,False,56
+"Output, Gastric Drainage Amount",False,56
+Output Y (ml)-Chest Tube Y - a #1 Right b #1 Mid c #1 Left,False,56
+Suprapubic Urine Output,True,56
